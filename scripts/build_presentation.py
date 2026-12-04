@@ -123,13 +123,20 @@ def _add_table(
     headers: list[str],
     rows: list[list[str]],
     font_size: int = 11.5,
+    col_widths: list[float] | None = None,
 ) -> None:
     table_shape = slide.shapes.add_table(
         len(rows) + 1, len(headers), Inches(left), Inches(top), Inches(width), Inches(height)
     )
     tbl = table_shape.table
+    if col_widths:
+        for idx, cw in enumerate(col_widths):
+            tbl.columns[idx].width = Inches(cw)
+
     for c_idx, h in enumerate(headers):
         cell = tbl.cell(0, c_idx)
+        cell.margin_top = Pt(3)
+        cell.margin_bottom = Pt(3)
         cell.fill.solid()
         cell.fill.fore_color.rgb = NAVY
         p = cell.text_frame.paragraphs[0]
@@ -143,6 +150,8 @@ def _add_table(
         bg_col = WHITE if r_idx % 2 == 1 else RGBColor(241, 245, 249)
         for c_idx, val in enumerate(row):
             cell = tbl.cell(r_idx, c_idx)
+            cell.margin_top = Pt(2)
+            cell.margin_bottom = Pt(2)
             cell.fill.solid()
             cell.fill.fore_color.rgb = bg_col
             p = cell.text_frame.paragraphs[0]
@@ -322,7 +331,8 @@ def build_deck() -> Path:
             ["equipment_involved", "Normalized short phrase", "Canonical lowercase phrases (scaffold, skylight, forklift, trench wall, electrical panel...) or 'none / not specified'"],
             ["missing_control", "8 closed labels", "Fall protection/harness, Guardrails/edge protection, LOTO/de-energization, Trench shoring, Crane exclusion zone, PPE, Inspection/supervision, None stated"],
         ],
-        font_size=11.5,
+        font_size=11.0,
+        col_widths=[2.0, 2.2, 7.9],
     )
     _add_card(
         s5, 0.6, 4.95, 12.1, 1.85,
@@ -403,13 +413,14 @@ def build_deck() -> Path:
         comp_rows.append([m_name, r["field"], p, rc, mf, em])
 
     _add_table(
-        s8, 0.5, 1.38, 12.3, 3.6,
+        s8, 0.5, 1.35, 12.3, 3.45,
         ["Model", "Field", "Precision", "Recall", "Macro-F1", "Exact Match"],
         comp_rows,
-        font_size=10.5,
+        font_size=9.5,
+        col_widths=[2.8, 2.3, 1.8, 1.8, 1.8, 1.8],
     )
     _add_card(
-        s8, 0.5, 5.15, 12.3, 1.75,
+        s8, 0.5, 5.18, 12.3, 1.72,
         "Honest Error Analysis (Why Some Fields Are Lower)",
         [
             "LLM beats Baseline sharply on cause (+29.2 pp Macro-F1: 0.8025 vs 0.5107), activity (+15.2 pp: 0.7421 vs 0.5897), and missing_control (+16.3 pp: 0.4241 vs 0.2616).",
