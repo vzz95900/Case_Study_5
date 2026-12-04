@@ -77,8 +77,7 @@ If `--csv-path` is omitted, `scripts/prepare_data.py` generates a realistic 600-
 | [`docs/LABELING_GUIDE.md`](docs/LABELING_GUIDE.md) | 4-field taxonomy (`cause`, `activity`, `equipment_involved`, `missing_control`), inclusion/exclusion rules, tie-breakers, and examples |
 | [`docs/DATA_LIMITATIONS.md`](docs/DATA_LIMITATIONS.md) | Rigorous analysis of missing exposure denominators, reporting/severity bias, underreporting, and risk fallacies |
 | [`docs/DESIGN_MULTILINGUAL.md`](docs/DESIGN_MULTILINGUAL.md) | System design for low-resource Indian construction near-misses (English/Hindi/Marathi code-mixing, WhatsApp/voice, `BGE-M3`, QLoRA/active learning) |
-| [`docs/PPT_OUTLINE.md`](docs/PPT_OUTLINE.md) | 14-slide presentation outline mapped directly to all rubric criteria |
-| [`outputs/Case5_Site_Safety_Presentation.pptx`](outputs/Case5_Site_Safety_Presentation.pptx) | Ready-to-present 14-slide PowerPoint deck generated via [`scripts/build_presentation.py`](scripts/build_presentation.py) |
+| [`docs/PPT_OUTLINE.md`](docs/PPT_OUTLINE.md) | 14-slide presentation outline mapped directly to all rubric criteria (generate `.pptx` locally via [`scripts/build_presentation.py`](scripts/build_presentation.py)) |
 | [`scripts/prepare_data.py`](scripts/prepare_data.py) | Schema normalizer, deterministic 150-record split, coded-field stripper |
 | [`scripts/label_tool.py`](scripts/label_tool.py) & [`scripts/label_web.py`](scripts/label_web.py) | Blind CLI and 1-click browser annotation tools (hide all OSHA coded fields) |
 | [`scripts/compute_iaa.py`](scripts/compute_iaa.py) | Computes Exact Match % and Cohen's $\kappa$ across double-labeled records |
