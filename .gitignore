@@ -26,14 +26,23 @@ htmlcov/
 .env.*
 *.log
 
-# Presentation, study docs & assignment prompt (submitted separately / local only)
+# Derived binary models, RAG vector index & intermediate OSHA splits (rebuilt by run_pipeline.py)
+outputs/rag_index/
+outputs/*.joblib
+outputs/*_checkpoint.jsonl
+data/osha_clean.csv
+data/osha_train_corpus.csv
+data/osha_train_enriched.csv
+data/osha_test_blind.csv
+
+# Presentation, personal study guide & assignment PDF
 *.pptx
 *.docx
 *.zip
+scripts/build_study_guide_docx.py
 AI ML Case Study Assignment.pdf
 
-# Checkpoints & OS/IDE files
-outputs/*_checkpoint.jsonl
+# IDE & OS files
 .vscode/
 .idea/
 .DS_Store
