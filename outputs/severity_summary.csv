@@ -1,0 +1,54 @@
+activity,cause,total_incidents,fatal_count,severe_count,hosp_only_count,non_hosp_count,fatality_rate_pct,fatal_or_hosp_rate_pct
+Other,Other,1707,1054,1054,0,653,61.7,61.7
+Other,Fall from height,847,521,521,0,326,61.5,61.5
+Other,Struck by object,279,217,217,0,62,77.8,77.8
+Roofing,Fall from height,266,182,182,0,84,68.4,68.4
+Other,Caught in/between,486,161,161,0,325,33.1,33.1
+Concreting,Fall from height,182,114,114,0,68,62.6,62.6
+Scaffolding,Fall from height,115,81,81,0,34,70.4,70.4
+Lifting/rigging,Fall from height,83,61,61,0,22,73.5,73.5
+Other,Electrocution,68,54,54,0,14,79.4,79.4
+Excavation,Trench/cave-in,68,53,53,0,15,77.9,77.9
+Lifting/rigging,Other,66,50,50,0,16,75.8,75.8
+Concreting,Other,49,37,37,0,12,75.5,75.5
+Electrical work,Electrocution,56,34,34,0,22,60.7,60.7
+Roofing,Other,38,32,32,0,6,84.2,84.2
+Excavation,Other,30,21,21,0,9,70.0,70.0
+Other,Chemical/burn,28,17,17,0,11,60.7,60.7
+Electrical work,Other,27,16,16,0,11,59.3,59.3
+Other,Slip/trip,64,15,15,0,49,23.4,23.4
+Lifting/rigging,Electrocution,17,14,14,0,3,82.4,82.4
+Welding/cutting,Other,26,12,12,0,14,46.2,46.2
+Lifting/rigging,Caught in/between,19,11,11,0,8,57.9,57.9
+Scaffolding,Other,16,10,10,0,6,62.5,62.5
+Electrical work,Fall from height,14,9,9,0,5,64.3,64.3
+Concreting,Caught in/between,17,8,8,0,9,47.1,47.1
+Welding/cutting,Fall from height,10,8,8,0,2,80.0,80.0
+Excavation,Fall from height,12,7,7,0,5,58.3,58.3
+Concreting,Electrocution,7,6,6,0,1,85.7,85.7
+Roofing,Electrocution,6,6,6,0,0,100.0,100.0
+Concreting,Struck by object,6,5,5,0,1,83.3,83.3
+Other,Trench/cave-in,5,5,5,0,0,100.0,100.0
+Welding/cutting,Caught in/between,10,4,4,0,6,40.0,40.0
+Excavation,Struck by object,4,4,4,0,0,100.0,100.0
+Scaffolding,Electrocution,4,4,4,0,0,100.0,100.0
+Lifting/rigging,Struck by object,6,3,3,0,3,50.0,50.0
+Roofing,Slip/trip,6,3,3,0,3,50.0,50.0
+Lifting/rigging,Slip/trip,4,3,3,0,1,75.0,75.0
+Roofing,Struck by object,4,3,3,0,1,75.0,75.0
+Welding/cutting,Chemical/burn,4,3,3,0,1,75.0,75.0
+Scaffolding,Struck by object,3,3,3,0,0,100.0,100.0
+Shuttering/formwork,Fall from height,5,2,2,0,3,40.0,40.0
+Electrical work,Struck by object,4,2,2,0,2,50.0,50.0
+Concreting,Slip/trip,3,2,2,0,1,66.7,66.7
+Roofing,Caught in/between,3,2,2,0,1,66.7,66.7
+Electrical work,Slip/trip,2,2,2,0,0,100.0,100.0
+Welding/cutting,Struck by object,2,2,2,0,0,100.0,100.0
+Electrical work,Caught in/between,9,1,1,0,8,11.1,11.1
+Concreting,Trench/cave-in,1,1,1,0,0,100.0,100.0
+Scaffolding,Chemical/burn,1,1,1,0,0,100.0,100.0
+Shuttering/formwork,Trench/cave-in,1,1,1,0,0,100.0,100.0
+Welding/cutting,Slip/trip,1,1,1,0,0,100.0,100.0
+Excavation,Caught in/between,1,0,0,0,1,0.0,0.0
+Scaffolding,Caught in/between,1,0,0,0,1,0.0,0.0
+Shuttering/formwork,Struck by object,1,0,0,0,1,0.0,0.0

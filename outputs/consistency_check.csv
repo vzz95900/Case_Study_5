@@ -1,0 +1,151 @@
+record_id,extracted_cause,extracted_activity,degree_of_injury,part_of_body,nature_of_injury,construction_end_use,osha_event_type,consistent,discrepancy_notes
+220825947,Trench/cave-in,Excavation,Fatal,Ribs,"Asphyxiation, Drowning",Unknown,Caught in or between,False,Extracted cause 'Trench/cave-in' != OSHA Event Type 'Caught in or between'
+220958797,Other,Other,Nonfatal,Whole Body,Serious Fall/Strike,Single family or duplex dwelling,Inhalation,True,OK
+220957674,Struck by object,Other,Nonfatal,Head,Laceration,Unknown,Struck-by,True,OK
+220915102,Struck by object,Lifting/rigging,Fatal,Whole Body,"Fracture, Broken Bones",Unknown,Struck against,True,OK
+220932172,Caught in/between,Other,Nonfatal,Hand,"Amputation, Crushing",Unknown,Caught in or between,True,OK
+220937908,Electrocution,Electrical work,Nonfatal,Shoulder,Electrocution,Unknown,Shock,True,OK
+220856942,Fall from height,Other,Fatal,Head,Laceration,Commercial building,Fall (from elevation),True,OK
+220807986,Struck by object,Other,Fatal,Head,Serious Fall/Strike,Unknown,Struck-by,True,OK
+220860084,Struck by object,Other,Fatal,Head,Serious Fall/Strike,Unknown,Struck-by,True,OK
+220847123,Caught in/between,Other,Fatal,Whole Body,Serious Fall/Strike,Unknown,Caught in or between,True,OK
+220904361,Slip/trip,Other,Fatal,Lungs (Puncture),"Asphyxiation, Drowning",Unknown,Inhalation,True,OK
+220933659,Caught in/between,Other,Nonfatal,Hand,Laceration,Unknown,Caught in or between,True,OK
+220825111,Struck by object,Lifting/rigging,Fatal,Ribs,"Asphyxiation, Drowning",Unknown,Card-vascular/resp. fail.,True,OK
+220857627,Struck by object,Lifting/rigging,Fatal,Face,Laceration,Unknown,Struck-by,True,OK
+220839922,Fall from height,Roofing,Fatal,Head,Laceration,Unknown,Fall (from elevation),True,OK
+220959415,Slip/trip,Other,Nonfatal,Wrist,"Fracture, Broken Bones",Unknown,Fall (same level),True,OK
+220977433,Struck by object,Lifting/rigging,Nonfatal,Face,Laceration,Unknown,Fall (from elevation),False,Extracted cause 'Struck by object' != OSHA Event Type 'Fall (from elevation)'
+220928303,Fall from height,Lifting/rigging,Fatal,Head,Head Trauma,Single family or duplex dwelling,Fall (from elevation),True,OK
+220951693,Slip/trip,Concreting,Nonfatal,Wrist,"Fracture, Broken Bones",Single family or duplex dwelling,Fall (from elevation),False,Extracted cause 'Slip/trip' != OSHA Event Type 'Fall (from elevation)'
+220810618,Caught in/between,Other,Fatal,Head,"Fracture, Broken Bones","Highway, road, street",Struck against,True,OK
+220804710,Fall from height,Roofing,Fatal,Head,Head Trauma,Unknown,Fall (from elevation),True,OK
+220783559,Other,Lifting/rigging,Fatal,Liver,"Bruising, Contusion",Unknown,Caught in or between,False,Extracted cause 'Other' != OSHA Event Type 'Caught in or between'
+220959944,Fall from height,Other,Fatal,Whole Body,Serious Fall/Strike,Sewer/water treatment plant,Fall (from elevation),True,OK
+220878763,Other,Other,Fatal,Heart,Serious Fall/Strike,Unknown,Other,True,OK
+220898761,Trench/cave-in,Excavation,Fatal,Left Leg,"Asphyxiation, Drowning",Commercial building,Caught in or between,False,Extracted cause 'Trench/cave-in' != OSHA Event Type 'Caught in or between'
+220796114,Struck by object,Other,Fatal,Abdomen,Serious Fall/Strike,Unknown,Struck-by,True,OK
+220883144,Caught in/between,Lifting/rigging,Fatal,Ribs,"Fracture, Broken Bones",Unknown,Caught in or between,True,OK
+220942585,Caught in/between,Other,Nonfatal,Fingers,"Amputation, Crushing",Unknown,Caught in or between,True,OK
+220983431,Slip/trip,Other,Nonfatal,Lower Leg,Serious Fall/Strike,Unknown,Fall (same level),True,OK
+220853626,Struck by object,Excavation,Fatal,Head,Serious Fall/Strike,Unknown,Struck-by,True,OK
+220946313,Chemical/burn,Other,Nonfatal,Left Leg,Fire Burn,Unknown,Other,True,OK
+220934236,Struck by object,Other,Nonfatal,Head,Serious Fall/Strike,Unknown,Other,True,OK
+220952170,Fall from height,Welding/cutting,Nonfatal,Internal Injuries,Dislocation,Multi-family dwelling,Fall (from elevation),True,OK
+220784912,Chemical/burn,Other,Fatal,Whole Body,Fire Burn,Unknown,Other,True,OK
+220836449,Struck by object,Other,Fatal,Internal Injuries,Serious Fall/Strike,Single family or duplex dwelling,Struck-by,True,OK
+220944664,Slip/trip,Other,Fatal,Head,Head Trauma,Unknown,Fall (same level),True,OK
+220794770,Electrocution,Electrical work,Fatal,Ribs,Electrocution,Commercial building,Shock,True,OK
+220927826,Caught in/between,Lifting/rigging,Nonfatal,Fingers,"Amputation, Crushing",Unknown,Caught in or between,True,OK
+220934111,Caught in/between,Other,Nonfatal,Hand,"Fracture, Broken Bones",Unknown,Caught in or between,True,OK
+220903645,Trench/cave-in,Excavation,Fatal,Whole Body,"Asphyxiation, Drowning",Single family or duplex dwelling,Other,True,OK
+220943997,Struck by object,Lifting/rigging,Fatal,Ribs,"Bruising, Contusion",Unknown,Caught in or between,False,Extracted cause 'Struck by object' != OSHA Event Type 'Caught in or between'
+220936496,Electrocution,Electrical work,Nonfatal,Forearm,"Bruising, Contusion",Unknown,Shock,True,OK
+220850671,Fall from height,Roofing,Nonfatal,Neck,Head Trauma,Unknown,Fall (from elevation),True,OK
+220920326,Struck by object,Other,Fatal,Head,"Bruising, Contusion",Unknown,Struck-by,True,OK
+220960058,Struck by object,Welding/cutting,Fatal,Neck,Head Trauma,Unknown,Other,True,OK
+220928527,Electrocution,Electrical work,Fatal,Whole Body,Fire Burn,Unknown,Other,True,OK
+220935696,Other,Other,Nonfatal,Fingers,"Amputation, Crushing",Unknown,Caught in or between,False,Extracted cause 'Other' != OSHA Event Type 'Caught in or between'
+220937619,Slip/trip,Other,Nonfatal,Femur,Serious Fall/Strike,Unknown,Fall (same level),True,OK
+220949820,Other,Welding/cutting,Nonfatal,Arm,"Fracture, Broken Bones",Commercial building,Struck-by,False,Extracted cause 'Other' != OSHA Event Type 'Struck-by'
+220920433,Other,Other,Fatal,Heart,Serious Fall/Strike,Unknown,Card-vascular/resp. fail.,True,OK
+220858310,Other,Other,Fatal,Internal Injuries,Serious Fall/Strike,Unknown,Other,True,OK
+220977292,Fall from height,Other,Nonfatal,Left Leg,"Fracture, Broken Bones",Unknown,Fall (from elevation),True,OK
+220971055,Fall from height,Shuttering/formwork,Nonfatal,Internal Injuries,"Bruising, Contusion",Single family or duplex dwelling,Fall (from elevation),True,OK
+220791545,Struck by object,Other,Fatal,Ribs,Serious Fall/Strike,Unknown,Struck against,True,OK
+220938930,Struck by object,Other,Nonfatal,Head,"Fracture, Broken Bones",Unknown,Struck-by,True,OK
+220961239,Fall from height,Roofing,Nonfatal,Lower Leg,Head Trauma,Other building,Fall (from elevation),True,OK
+220850739,Fall from height,Roofing,Fatal,Head,Serious Fall/Strike,Commercial building,Fall (from elevation),True,OK
+220922934,Fall from height,Lifting/rigging,Fatal,Internal Injuries,Laceration,Unknown,Fall (from elevation),True,OK
+220945356,Electrocution,Other,Nonfatal,Multiple,Electrocution,Unknown,Shock,True,OK
+220845291,Struck by object,Other,Fatal,Head,Serious Fall/Strike,Unknown,Struck-by,True,OK
+220966048,Caught in/between,Other,Nonfatal,Arm,"Fracture, Broken Bones",Unknown,Caught in or between,True,OK
+220938914,Caught in/between,Other,Nonfatal,Fingers,"Amputation, Crushing",Unknown,Caught in or between,True,OK
+220790158,Struck by object,Lifting/rigging,Fatal,Whole Body,Serious Fall/Strike,Unknown,Caught in or between,False,Extracted cause 'Struck by object' != OSHA Event Type 'Caught in or between'
+220935530,Struck by object,Lifting/rigging,Nonfatal,Lungs (Puncture),"Fracture, Broken Bones",Other building,Struck-by,True,OK
+220943989,Struck by object,Other,Fatal,Abdomen,Puncture,Unknown,Fall (same level),True,OK
+220891907,Struck by object,Concreting,Fatal,Internal Injuries,"Fracture, Broken Bones","Highway, road, street",Struck-by,True,OK
+220975155,Trench/cave-in,Excavation,Nonfatal,Knee,Fall/strike,Sewer/water treatment plant,Struck-by,False,Extracted cause 'Trench/cave-in' != OSHA Event Type 'Struck-by'
+220839047,Fall from height,Other,Fatal,Hip,"Fracture, Broken Bones",Single family or duplex dwelling,Fall (from elevation),True,OK
+220826333,Struck by object,Other,Fatal,Internal Injuries,Serious Fall/Strike,Unknown,Struck-by,True,OK
+220862429,Slip/trip,Other,Fatal,Head,Laceration,Unknown,Fall (same level),True,OK
+220938377,Fall from height,Other,Nonfatal,Head,"Bruising, Contusion",Unknown,Fall (from elevation),True,OK
+220965982,Struck by object,Other,Fatal,Head,Serious Fall/Strike,Unknown,Caught in or between,False,Extracted cause 'Struck by object' != OSHA Event Type 'Caught in or between'
+220921365,Fall from height,Shuttering/formwork,Nonfatal,Back,Serious Fall/Strike,Commercial building,Fall (from elevation),True,OK
+220920672,Fall from height,Shuttering/formwork,Nonfatal,Face,"Fracture, Broken Bones",Commercial building,Fall (from elevation),True,OK
+220928766,Fall from height,Other,Nonfatal,Head,Head Trauma,Unknown,Fall (from elevation),True,OK
+220954762,Chemical/burn,Other,Nonfatal,Face,Fire Burn,Unknown,Other,True,OK
+220845507,Other,Other,Fatal,Heart,Serious Fall/Strike,Unknown,Other,True,OK
+220832026,Struck by object,Welding/cutting,Fatal,Femur,Laceration,Single family or duplex dwelling,Struck-by,True,OK
+220830756,Other,Other,Fatal,Heart,Serious Fall/Strike,Unknown,Card-vascular/resp. fail.,True,OK
+220958508,Trench/cave-in,Excavation,Fatal,Whole Body,Serious Fall/Strike,Unknown,Other,True,OK
+220850978,Electrocution,Concreting,Fatal,Whole Body,Electrocution,Single family or duplex dwelling,Shock,True,OK
+220794143,Fall from height,Lifting/rigging,Fatal,Head,Serious Fall/Strike,Unknown,Fall (from elevation),True,OK
+220970578,Caught in/between,Lifting/rigging,Nonfatal,Fingers,"Amputation, Crushing",Unknown,Caught in or between,True,OK
+220910624,Struck by object,Other,Fatal,Head,"Fracture, Broken Bones",Unknown,Struck-by,True,OK
+220957112,Other,Welding/cutting,Nonfatal,Fingers,Laceration,Unknown,Struck against,True,OK
+220938542,Electrocution,Electrical work,Fatal,Ribs,Electrocution,Unknown,Shock,True,OK
+220905178,Struck by object,Other,Fatal,Ribs,Laceration,Unknown,Struck-by,True,OK
+220952956,Caught in/between,Other,Nonfatal,Fingers,"Amputation, Crushing",Unknown,Caught in or between,True,OK
+220969877,Struck by object,Other,Fatal,Head,Serious Fall/Strike,Unknown,Struck against,True,OK
+220953061,Caught in/between,Lifting/rigging,Nonfatal,Fingers,Laceration,Unknown,Struck-by,False,Extracted cause 'Caught in/between' != OSHA Event Type 'Struck-by'
+220952998,Fall from height,Other,Nonfatal,Left Leg,"Bruising, Contusion",Unknown,Fall (from elevation),True,OK
+220850044,Fall from height,Other,Fatal,Abdomen,Serious Fall/Strike,Unknown,Struck against,True,OK
+220831986,Struck by object,Other,Fatal,Lower Leg,Laceration,Unknown,Struck-by,True,OK
+220864995,Other,Lifting/rigging,Fatal,Internal Injuries,Heat Exhaustion,Unknown,Other,True,OK
+220792279,Electrocution,Lifting/rigging,Fatal,Head,"Fracture, Broken Bones",Multi-family dwelling,Fall (from elevation),False,Cause='Electrocution' lacks electrical/burn OSHA Nature or Event Type; Extracted cause 'Electrocution' != OSHA Event Type 'Fall (from elevation)'
+220806145,Struck by object,Other,Fatal,Back,Serious Fall/Strike,Unknown,Struck-by,True,OK
+220798888,Fall from height,Roofing,Fatal,Head,Head Trauma,Commercial building,Fall (from elevation),True,OK
+220892210,Other,Other,Fatal,Whole Body,"Asphyxiation, Drowning",Unknown,Inhalation,True,OK
+220832299,Struck by object,Welding/cutting,Fatal,Whole Body,Serious Fall/Strike,Unknown,Fall (from elevation),False,Extracted cause 'Struck by object' != OSHA Event Type 'Fall (from elevation)'
+220883177,Other,Other,Fatal,Heart,Serious Fall/Strike,Unknown,Other,True,OK
+220813620,Fall from height,Roofing,Fatal,Head,"Fracture, Broken Bones",Single family or duplex dwelling,Fall (from elevation),True,OK
+220846331,Other,Other,Fatal,Ribs,Serious Fall/Strike,Unknown,Card-vascular/resp. fail.,True,OK
+220896328,Other,Other,Fatal,Ribs,Serious Fall/Strike,Unknown,Other,True,OK
+220887137,Chemical/burn,Other,Fatal,Internal Injuries,Fire Burn,Other building,Other,True,OK
+220929590,Struck by object,Shuttering/formwork,Nonfatal,Neck,"Fracture, Broken Bones",Refinery,Struck-by,True,OK
+220937452,Struck by object,Other,Fatal,Right Eye,Dislocation,Unknown,Struck-by,True,OK
+220931232,Caught in/between,Other,Nonfatal,Fingers,"Fracture, Broken Bones",Unknown,Caught in or between,True,OK
+220936561,Chemical/burn,Welding/cutting,Nonfatal,Shoulder,Fire Burn,Unknown,Other,True,OK
+220916522,Fall from height,Other,Fatal,Head,Head Trauma,Unknown,Fall (from elevation),True,OK
+220862502,Other,Other,Fatal,Heart,Serious Fall/Strike,Unknown,Card-vascular/resp. fail.,True,OK
+220913354,Fall from height,Roofing,Fatal,Head,Serious Fall/Strike,Other building,Fall (from elevation),True,OK
+220943914,Chemical/burn,Other,Nonfatal,Ribs,Chemical Burn,Unknown,Struck-by,False,Extracted cause 'Chemical/burn' != OSHA Event Type 'Struck-by'
+220795959,Caught in/between,Lifting/rigging,Nonfatal,Fingers,"Amputation, Crushing",Unknown,Caught in or between,True,OK
+220884001,Caught in/between,Lifting/rigging,Fatal,Multiple,Serious Fall/Strike,Unknown,Caught in or between,True,OK
+220958813,Fall from height,Other,Fatal,Head,Serious Fall/Strike,Unknown,Fall (same level),True,OK
+220946818,Other,Welding/cutting,Nonfatal,Fingers,"Amputation, Crushing",Unknown,Other,True,OK
+220962468,Struck by object,Other,Nonfatal,Left Leg,Head Trauma,Unknown,Struck-by,True,OK
+220945364,Fall from height,Roofing,Nonfatal,Head,"Bruising, Contusion",Unknown,Fall (from elevation),True,OK
+220947477,Fall from height,Shuttering/formwork,Nonfatal,Back,"Fracture, Broken Bones",Unknown,Fall (from elevation),True,OK
+220964761,Struck by object,Lifting/rigging,Nonfatal,Left Leg,Serious Fall/Strike,Commercial building,Struck-by,True,OK
+220939052,Struck by object,Lifting/rigging,Nonfatal,Ribs,"Bruising, Contusion",Unknown,Caught in or between,False,Extracted cause 'Struck by object' != OSHA Event Type 'Caught in or between'
+220932743,Caught in/between,Lifting/rigging,Nonfatal,Fingers,"Amputation, Crushing",Unknown,Struck-by,False,Extracted cause 'Caught in/between' != OSHA Event Type 'Struck-by'
+220804645,Fall from height,Roofing,Fatal,Head,Head Trauma,Unknown,Fall (from elevation),True,OK
+220854921,Other,Welding/cutting,Fatal,Whole Body,Serious Fall/Strike,Unknown,Other,True,OK
+220829204,Struck by object,Electrical work,Fatal,Head,Head Trauma,Unknown,Other,True,OK
+220926836,Struck by object,Welding/cutting,Fatal,Internal Injuries,Serious Fall/Strike,Unknown,Fall (from elevation),False,Extracted cause 'Struck by object' != OSHA Event Type 'Fall (from elevation)'
+220946420,Caught in/between,Other,Nonfatal,Fingers,"Amputation, Crushing",Unknown,Caught in or between,True,OK
+220920425,Other,Other,Fatal,Heart,Serious Fall/Strike,Unknown,Card-vascular/resp. fail.,True,OK
+220951198,Struck by object,Other,Fatal,Whole Body,Serious Fall/Strike,Unknown,Struck-by,True,OK
+220857197,Fall from height,Scaffolding,Fatal,Internal Injuries,Head Trauma,Other building,Fall (from elevation),True,OK
+220799860,Struck by object,Other,Fatal,Head,"Fracture, Broken Bones",Unknown,Struck-by,True,OK
+220943062,Fall from height,Other,Nonfatal,Left Leg,"Fracture, Broken Bones",Unknown,Fall (from elevation),True,OK
+220793384,Caught in/between,Shuttering/formwork,Fatal,Internal Injuries,Laceration,Commercial building,Struck-by,False,Extracted cause 'Caught in/between' != OSHA Event Type 'Struck-by'
+220896898,Struck by object,Roofing,Fatal,Head,Head Trauma,Unknown,Struck-by,True,OK
+220947204,Struck by object,Lifting/rigging,Fatal,Head,Serious Fall/Strike,Unknown,Struck-by,True,OK
+220860746,Electrocution,Electrical work,Fatal,Face,Electrocution,Unknown,Shock,True,OK
+220957500,Struck by object,Other,Fatal,Head,"Fracture, Broken Bones",Unknown,Struck-by,True,OK
+220818108,Other,Other,Fatal,0,"Asphyxiation, Drowning",Unknown,Inhalation,True,OK
+220935852,Electrocution,Electrical work,Nonfatal,Hand,Electrocution,Unknown,Shock,True,OK
+220896740,Other,Other,Fatal,Heart,Serious Fall/Strike,Unknown,Inhalation,True,OK
+220818322,Other,Other,Fatal,Heart,Serious Fall/Strike,Unknown,Other,True,OK
+220896641,Struck by object,Lifting/rigging,Fatal,Ribs,Serious Fall/Strike,Unknown,Other,True,OK
+220817670,Slip/trip,Other,Fatal,Head,"Fracture, Broken Bones",Unknown,Fall (same level),True,OK
+220800569,Caught in/between,Other,Nonfatal,Fingers,"Amputation, Crushing",Unknown,Caught in or between,True,OK
+220855860,Fall from height,Roofing,Fatal,Head,"Fracture, Broken Bones",Unknown,Fall (from elevation),True,OK
+220855803,Struck by object,Lifting/rigging,Fatal,Left Leg,Laceration,Unknown,Struck-by,True,OK
+220928352,Fall from height,Other,Nonfatal,Head,Laceration,Unknown,Fall (from elevation),True,OK
+220781421,Fall from height,Other,Fatal,Internal Injuries,Serious Fall/Strike,Unknown,Fall (from elevation),True,OK
+220940431,Struck by object,Lifting/rigging,Nonfatal,Head,Head Trauma,Unknown,Struck against,True,OK
+220797773,Struck by object,Other,Fatal,Whole Body,Serious Fall/Strike,Unknown,Struck-by,True,OK

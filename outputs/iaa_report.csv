@@ -1,0 +1,5 @@
+field,n_records,exact_matches,exact_match_pct,cohens_kappa
+cause,50,45,90.0,0.869
+activity,50,46,92.0,0.8618
+equipment_involved,50,45,90.0,0.8945
+missing_control,50,39,78.0,0.704

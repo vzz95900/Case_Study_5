@@ -1,0 +1,1837 @@
+{
+  "summary": {
+    "total_queries": 20,
+    "retriever_backend": "neural",
+    "programmatic_grounding_passed": 20,
+    "programmatic_grounding_pass_rate_pct": 100.0,
+    "scoring_rubric": {
+      "relevance_score_1_to_5": "1=Irrelevant, 3=Partially relevant trade/hazard, 5=Exact activity & hazard match",
+      "grounding_faithfulness_pass_fail": "Pass iff every warning & control strictly matches cited Record IDs with no fabricated facts"
+    },
+    "human_scored_queries": 20,
+    "mean_relevance_1_to_5": 4.25,
+    "human_grounding_pass_rate_pct": 100.0
+  },
+  "results": [
+    {
+      "query_id": "Q01",
+      "trade": "Formwork / Carpentry",
+      "planned_activity": "Shuttering for a bridge pier at 8 m height with a crane working nearby",
+      "retrieved_top_3": [
+        {
+          "record_id": "220886956",
+          "narrative": "At 4:20 p.m. on September 16, 2016, an employee was conducting repairs of the West Whiting overhead crane. The employee was working from a bridge/catwalk mounted on the crane and was using a personal fall arrest system (harness and lanyard) and a lifeline. The lifeline was permanently attached to the building's structure and not the crane. Upon completion of the repairs, the employee stayed on the bridge of the crane while his lanyard was still attached to the lifeline. The employee asked the crane operator, to move the crane in order to monitor its operation from the bridge/catwalk. The crane operator complied with the request and moved the crane south from its position. The employee was dragged off the crane because the lanyard was still attached to the lifeline. The lanyard's hook broke, and the employee fell approximately 34-ft to the ground below. The employee was pronounced dead at the hospital as a result of multiple injuries to the head and torso.",
+          "cause": "Fall from height",
+          "activity": "Lifting/rigging",
+          "equipment_involved": "crane",
+          "missing_control": "Fall protection/harness",
+          "evidence_span": "The lanyard's hook broke, and the employee fell approximately 34-ft to the ground below.",
+          "bm25_score": 23.4057,
+          "dense_score": 0.0,
+          "rrf_score": 0.02382,
+          "rerank_score": -2.6432,
+          "confidence_pct": 6.6
+        },
+        {
+          "record_id": "220921621",
+          "narrative": "On December 9, 2016 at 8:45 a.m., an employee fell from a damaged ladder. The employee was using the ladder to access an I-beam to walk onto a catwalk on a bridge crane, with the intention of the changing the light bulbs. The worker fell from the ladder, hitting the concrete below. Both feet of the ladder were badly damaged.",
+          "cause": "Fall from height",
+          "activity": "Lifting/rigging",
+          "equipment_involved": "ladder",
+          "missing_control": "None stated",
+          "evidence_span": "On December 9, 2016 at 8:45 a.m., an employee fell from a damaged ladder.",
+          "bm25_score": 22.7391,
+          "dense_score": 0.0,
+          "rrf_score": 0.02308,
+          "rerank_score": -2.9928,
+          "confidence_pct": 4.8
+        },
+        {
+          "record_id": "220922132",
+          "narrative": "On January 15, 2017, a crew, of three employees, was working in the east bunk of the paint shop. The crew consisted of an employee, a coworker, and a Lead-man. The work in the paint shop consisted of finishing bridge girders and other miscellaneous components, which involved employees handling, grinding, blasting, inspecting and finishing the components. Four overhead cranes were in operation in the paint shop for material handling purposes. The cranes shared the same set of rails, running east to west. Two 25 ton cranes were used to perform tandem lifts for the large bridge girders. Tandem lifts were typically accomplished with two double leg chain sets and two crane operators. Four girders had been staged in the bunk with a space left open in the middle. At approximately 3:45 p.m., the employee and the coworker were operating the east and west cranes, respectively, to set a 122 ft. long bridge girder down onto two paint stands in the open space. The girder weighed approximately 44,000 lbs. The bottom flange of the girder was 18 inches wide and the web was approximately 8.5 feet tall. The employees had placed their rigging at the quarter points from the girder ends. The girder had been set down on the stands and two bars clamps were used to secure the girder to the stands; one on each stand and on opposite sides of the girder. The employees began unhooking their rigging. The coworker had walked the west crane hoist and rigging down to the west end of the girder after it was unhooked. The employee had unhooked the rigging from the girder and was in the process of raising the crane hoist for the rigging to clear the floor. As the hoist was raised, the hook on the south side of the girder caught the bottom flange, causing the girder to become unbalanced. The girder tipped over and fell, striking the employee. The girder falling created a domino effect with two other girders staged to the north and knocked them off the stands. The employee suffered blunt force trauma to the chest, abdomen and the pelvis and was killed.",
+          "cause": "Fall from height",
+          "activity": "Lifting/rigging",
+          "equipment_involved": "crane",
+          "missing_control": "Fall protection/harness",
+          "evidence_span": "As the hoist was raised, the hook on the south side of the girder caught the bottom flange, causing the girder to become unbalanced.",
+          "bm25_score": 18.0536,
+          "dense_score": 0.4283,
+          "rrf_score": 0.02409,
+          "rerank_score": -4.0328,
+          "confidence_pct": 1.7
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Shuttering for a bridge pier at 8 m height with a crane working nearby",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220886956, 220921621, 220922132), primary historical hazards for this task involve Fall from height. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Fall from height risk during lifting/rigging involving crane (missing control: Fall protection/harness).",
+            "preventive_control": "Enforce 100% tie-off with inspected full-body harnesses, lifelines, and certified anchor points before elevation work.",
+            "cited_record_ids": [
+              "220886956"
+            ],
+            "verbatim_quote": "The lanyard's hook broke, and the employee fell approximately 34-ft to the ground below."
+          },
+          {
+            "hazard_summary": "Fall from height risk during lifting/rigging involving ladder (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220921621"
+            ],
+            "verbatim_quote": "On December 9, 2016 at 8:45 a.m., an employee fell from a damaged ladder."
+          },
+          {
+            "hazard_summary": "Fall from height risk during lifting/rigging involving crane (missing control: Fall protection/harness).",
+            "preventive_control": "Enforce 100% tie-off with inspected full-body harnesses, lifelines, and certified anchor points before elevation work.",
+            "cited_record_ids": [
+              "220922132"
+            ],
+            "verbatim_quote": "As the hoist was raised, the hook on the south side of the girder caught the bottom flange, causing the girder to become unbalanced."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 2,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "Lexical trap: matched bridge crane repair instead of bridge pier shuttering"
+      }
+    },
+    {
+      "query_id": "Q02",
+      "trade": "Excavation / Utilities",
+      "planned_activity": "Laying 200mm PVC sewer pipe inside a 9 ft deep trench after overnight rain",
+      "retrieved_top_3": [
+        {
+          "record_id": "220874903",
+          "narrative": "At 12:00 a.m. on August 1, 2016, a team was working at a construction site of a new water retention pond. The crew consisted of two employers and three workers, which were digging a trench to install an 8 foot diameter PVC drainage pipe. The pipe measured approximately 40 to 60 feet in length, requiring it to be installed in three sections. As the first employer used a hydraulic excavator to create the trench, the other employer and two of the workers assisted Employee #1, who was in the trench, to install the sections of piping. Once the first two sections of piping were laid and the last section of trench was dug, the first employer dismounted the excavator and joined the crew at the edge of the trench. Unexpectedly, the sides of the trench collapsed and engulfed Employee #1 who died as a result of suffocation. suffocation.",
+          "cause": "Trench/cave-in",
+          "activity": "Excavation",
+          "equipment_involved": "excavator",
+          "missing_control": "Trench shoring",
+          "evidence_span": "Unexpectedly, the sides of the trench collapsed and engulfed Employee #1 who died as a result of suffocation.",
+          "bm25_score": 18.6558,
+          "dense_score": 0.5219,
+          "rrf_score": 0.02821,
+          "rerank_score": 1.7221,
+          "confidence_pct": 84.8
+        },
+        {
+          "record_id": "220801393",
+          "narrative": "At 2:50 p.m. on October 6, 2015, an employee was working in a 9 ft 6 in deep by 4 ft wide trench. While setting a 24 in corrugated storm sewer pipe, the sidewall caved in burying the employee completely. Suffering from crushing of the chest and head, the employee was extracted and transported to the hospital where he died from his injuries at 11:00 a.m. on October 8, 2016.",
+          "cause": "Trench/cave-in",
+          "activity": "Excavation",
+          "equipment_involved": "trench wall",
+          "missing_control": "None stated",
+          "evidence_span": "While setting a 24 in corrugated storm sewer pipe, the sidewall caved in burying the employee completely.",
+          "bm25_score": 29.508,
+          "dense_score": 0.5482,
+          "rrf_score": 0.03252,
+          "rerank_score": 1.7138,
+          "confidence_pct": 84.7
+        },
+        {
+          "record_id": "220937585",
+          "narrative": "At approximately 1:00 p.m. on March 8, 2017, an employee was laying horizontal PVC sewer pipe line in an excavation from the residence to the main vertical sewer clean out pipe tie in. The employee had just entered the 6-foot deep section of the excavation, and did not recall anything after that. The employee called out to operator to get him out of the excavation. The employee allegedly struck his head against an object resulting in seizures. The employee was airlifted to Orange Park Medical Center and admitted.",
+          "cause": "Trench/cave-in",
+          "activity": "Excavation",
+          "equipment_involved": "none / not specified",
+          "missing_control": "None stated",
+          "evidence_span": "The employee allegedly struck his head against an object resulting in seizures.",
+          "bm25_score": 31.122,
+          "dense_score": 0.0,
+          "rrf_score": 0.02409,
+          "rerank_score": 1.0745,
+          "confidence_pct": 74.5
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Laying 200mm PVC sewer pipe inside a 9 ft deep trench after overnight rain",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220874903, 220801393, 220937585), primary historical hazards for this task involve Trench/cave-in. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Trench/cave-in risk during excavation involving excavator (missing control: Trench shoring).",
+            "preventive_control": "Install engineered trench boxes, hydraulic shoring, or OSHA-compliant sloping/benching and inspect soil conditions before entry.",
+            "cited_record_ids": [
+              "220874903"
+            ],
+            "verbatim_quote": "Unexpectedly, the sides of the trench collapsed and engulfed Employee #1 who died as a result of suffocation."
+          },
+          {
+            "hazard_summary": "Trench/cave-in risk during excavation involving trench wall (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220801393"
+            ],
+            "verbatim_quote": "While setting a 24 in corrugated storm sewer pipe, the sidewall caved in burying the employee completely."
+          },
+          {
+            "hazard_summary": "Trench/cave-in risk during excavation involving none / not specified (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220937585"
+            ],
+            "verbatim_quote": "The employee allegedly struck his head against an object resulting in seizures."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 5,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "Exact PVC sewer pipe trench cave-in matches across all 3"
+      }
+    },
+    {
+      "query_id": "Q03",
+      "trade": "Roofing",
+      "planned_activity": "Tearing off old warehouse roof membrane near unguarded acrylic skylights",
+      "retrieved_top_3": [
+        {
+          "record_id": "220916662",
+          "narrative": "At 10:00 a.m. on December 24, 2016, an employee was applying a waterproof membrane over the existing metal roof on a one story warehouse building. The employee stepped onto an unprotected skylight and fell 30 feet to the concrete floor. The employee sustained severe head injuries, broken bones and died from the injuries.",
+          "cause": "Fall from height",
+          "activity": "Roofing",
+          "equipment_involved": "skylight",
+          "missing_control": "None stated",
+          "evidence_span": "The employee stepped onto an unprotected skylight and fell 30 feet to the concrete floor.",
+          "bm25_score": 14.6107,
+          "dense_score": 0.6452,
+          "rrf_score": 0.03178,
+          "rerank_score": 3.2128,
+          "confidence_pct": 96.1
+        },
+        {
+          "record_id": "220939466",
+          "narrative": "At approximately 9:30 a.m. on March 8, 2017, an employee was detailing a HVAC equipment curb applying rubber membrane near an unguarded roof's ladder way hole, approximately 34 inch by 45 inch. The curb that the employee was working was approximately 20 inch from the unguarded ladder way hole. The employee inadvertently stepped into the access hole and fell approximately 21 feet down to the concrete. He suffered broken hip, right arm and ribs. The employee was hospitalized and treated for his injuries.",
+          "cause": "Fall from height",
+          "activity": "Roofing",
+          "equipment_involved": "ladder",
+          "missing_control": "None stated",
+          "evidence_span": "The employee inadvertently stepped into the access hole and fell approximately 21 feet down to the concrete.",
+          "bm25_score": 17.4581,
+          "dense_score": 0.0,
+          "rrf_score": 0.02382,
+          "rerank_score": 0.5759,
+          "confidence_pct": 64.0
+        },
+        {
+          "record_id": "220905590",
+          "narrative": "At 7:45 a.m. on November 12, 2016, an employee was rolling and cutting a rubber membrane. While walking backwards, the employee stepped into an unguarded skylight and fell approximately 23 feet to the concrete floor. The employee was killed from multiple injuries.",
+          "cause": "Fall from height",
+          "activity": "Roofing",
+          "equipment_involved": "skylight",
+          "missing_control": "None stated",
+          "evidence_span": "While walking backwards, the employee stepped into an unguarded skylight and fell approximately 23 feet to the concrete floor.",
+          "bm25_score": 12.5666,
+          "dense_score": 0.5325,
+          "rrf_score": 0.02798,
+          "rerank_score": 0.4219,
+          "confidence_pct": 60.4
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Tearing off old warehouse roof membrane near unguarded acrylic skylights",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220916662, 220939466, 220905590), primary historical hazards for this task involve Fall from height. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Fall from height risk during roofing involving skylight (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220916662"
+            ],
+            "verbatim_quote": "The employee stepped onto an unprotected skylight and fell 30 feet to the concrete floor."
+          },
+          {
+            "hazard_summary": "Fall from height risk during roofing involving ladder (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220939466"
+            ],
+            "verbatim_quote": "The employee inadvertently stepped into the access hole and fell approximately 21 feet down to the concrete."
+          },
+          {
+            "hazard_summary": "Fall from height risk during roofing involving skylight (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220905590"
+            ],
+            "verbatim_quote": "While walking backwards, the employee stepped into an unguarded skylight and fell approximately 23 feet to the concrete floor."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 5,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "Exact roof membrane + unprotected skylight falls"
+      }
+    },
+    {
+      "query_id": "Q04",
+      "trade": "Electrical",
+      "planned_activity": "Terminating feeder cables inside a 480V commercial distribution panel",
+      "retrieved_top_3": [
+        {
+          "record_id": "220913990",
+          "narrative": "At 7:30 a.m. on November 14, 2016, an employee was working with a coworker to install anchor bolts inside of a Power Distribution Unit for a server network. While the employees were inside of the cabinet PDU4B2, an Employee #1 was exposed to 480 volts on the line-feed side of the breaker, by direct or arc field contact. Employee #2 was leaning on a transformer and received an undetermined amount of voltage. Employee #1 was killed and Employee #2 suffered an electrical burn on his right shoulder and was not hospitalized.",
+          "cause": "Electrocution",
+          "activity": "Electrical work",
+          "equipment_involved": "none / not specified",
+          "missing_control": "LOTO/de-energization",
+          "evidence_span": "Employee #1 was killed and Employee #2 suffered an electrical burn on his right shoulder and was not hospitalized.",
+          "bm25_score": 11.9881,
+          "dense_score": 0.3145,
+          "rrf_score": 0.03054,
+          "rerank_score": -2.9967,
+          "confidence_pct": 4.8
+        },
+        {
+          "record_id": "220853113",
+          "narrative": "At 12:00 a.m. on May 15, 2016, a worker was conducting electrical work for a vessel. After he pulled a 24 volt DC communication wire from the main distribution power panel of a vessel, he fashioned a coil that was set outside the power panel. For an unknown reason, the worker then climbed inside the main distribution panel, which had been energized, and was electrocuted. electrocuted.",
+          "cause": "Electrocution",
+          "activity": "Electrical work",
+          "equipment_involved": "electrical panel",
+          "missing_control": "LOTO/de-energization",
+          "evidence_span": "For an unknown reason, the worker then climbed inside the main distribution panel, which had been energized, and was electrocuted.",
+          "bm25_score": 22.2372,
+          "dense_score": 0.3048,
+          "rrf_score": 0.03132,
+          "rerank_score": -4.7631,
+          "confidence_pct": 0.8
+        },
+        {
+          "record_id": "220946230",
+          "narrative": "At approximately 10:00 p.m. on March 30, 2017, an employee was troubleshooting a 480v switch gear. The employee was using a screwdriver inside an energized switch gear when the screwdriver caused a short between the bus bar and the frame which resulted in an arc flash. The employee received burns arc flash to his face and hands for which he was hospitalized.",
+          "cause": "Electrocution",
+          "activity": "Electrical work",
+          "equipment_involved": "none / not specified",
+          "missing_control": "LOTO/de-energization",
+          "evidence_span": "The employee was using a screwdriver inside an energized switch gear when the screwdriver caused a short between the bus bar and the frame which resulted in an arc flash.",
+          "bm25_score": 14.4611,
+          "dense_score": 0.0,
+          "rrf_score": 0.02357,
+          "rerank_score": -4.9519,
+          "confidence_pct": 0.7
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Terminating feeder cables inside a 480V commercial distribution panel",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220913990, 220853113, 220946230), primary historical hazards for this task involve Electrocution. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Electrocution risk during electrical work involving none / not specified (missing control: LOTO/de-energization).",
+            "preventive_control": "Apply Lockout/Tagout, verify zero energy state, and establish utility clearance/de-energization before work near energized conductors.",
+            "cited_record_ids": [
+              "220913990"
+            ],
+            "verbatim_quote": "Employee #1 was killed and Employee #2 suffered an electrical burn on his right shoulder and was not hospitalized."
+          },
+          {
+            "hazard_summary": "Electrocution risk during electrical work involving electrical panel (missing control: LOTO/de-energization).",
+            "preventive_control": "Apply Lockout/Tagout, verify zero energy state, and establish utility clearance/de-energization before work near energized conductors.",
+            "cited_record_ids": [
+              "220853113"
+            ],
+            "verbatim_quote": "For an unknown reason, the worker then climbed inside the main distribution panel, which had been energized, and was electrocuted."
+          },
+          {
+            "hazard_summary": "Electrocution risk during electrical work involving none / not specified (missing control: LOTO/de-energization).",
+            "preventive_control": "Apply Lockout/Tagout, verify zero energy state, and establish utility clearance/de-energization before work near energized conductors.",
+            "cited_record_ids": [
+              "220946230"
+            ],
+            "verbatim_quote": "The employee was using a screwdriver inside an energized switch gear when the screwdriver caused a short between the bus bar and the frame which resulted in an arc flash."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 5,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "Exact 480V PDU / switchgear arc-flash & shock"
+      }
+    },
+    {
+      "query_id": "Q05",
+      "trade": "Masonry / Scaffolding",
+      "planned_activity": "Laying exterior concrete blocks from a three-tier tubular welded scaffold",
+      "retrieved_top_3": [
+        {
+          "record_id": "220922827",
+          "narrative": "At approximately 4:30 a.m. on January 18, 2017, an employee was climbing the frames and cross bracing of a tubular welded frame scaffold in order to reach an elevated work platform. He fell 40 feet from the scaffold to a concrete slab below. The employee suffered severe trauma, including suspected multiple fractures, to all parts of the worker's body upon impact with the concrete slab and was killed.",
+          "cause": "Fall from height",
+          "activity": "Scaffolding",
+          "equipment_involved": "scaffold",
+          "missing_control": "None stated",
+          "evidence_span": "He fell 40 feet from the scaffold to a concrete slab below.",
+          "bm25_score": 26.3783,
+          "dense_score": 0.4724,
+          "rrf_score": 0.03279,
+          "rerank_score": 0.5147,
+          "confidence_pct": 62.6
+        },
+        {
+          "record_id": "220893432",
+          "narrative": "At approximately 10:30 a.m. on September 16, 2015, an employee was installing edging tile while working on tubular welded scaffolding. As the employee was kneeling down onto the scaffold working level, he grabbed onto a midrailing that popped off of the horizontal support and locking pin mechanism. The employee lost his balance and fell 7-feet onto a concrete lanai below striking the edge of the lanai. The employee was killed.",
+          "cause": "Fall from height",
+          "activity": "Scaffolding",
+          "equipment_involved": "scaffold",
+          "missing_control": "None stated",
+          "evidence_span": "The employee lost his balance and fell 7-feet onto a concrete lanai below striking the edge of the lanai.",
+          "bm25_score": 23.5874,
+          "dense_score": 0.3705,
+          "rrf_score": 0.02986,
+          "rerank_score": -0.2626,
+          "confidence_pct": 43.5
+        },
+        {
+          "record_id": "220803431",
+          "narrative": "At 10:30 a.m. on September 16, 2015, an employee was installing edging tile while working on a tubular welded scaffolding. As the employee was kneeling down onto the scaffold working level he grabbed onto a midrailing that popped off of the horizontal support and locking pin mechanism. The employee lost his balance and fell 7 feet onto a concrete lanai below, striking the edge of the lanai. The employee was killed as a result of internal bleeding from his injuries.",
+          "cause": "Fall from height",
+          "activity": "Scaffolding",
+          "equipment_involved": "scaffold",
+          "missing_control": "None stated",
+          "evidence_span": "The employee lost his balance and fell 7 feet onto a concrete lanai below, striking the edge of the lanai.",
+          "bm25_score": 23.8613,
+          "dense_score": 0.0,
+          "rrf_score": 0.02308,
+          "rerank_score": -0.4787,
+          "confidence_pct": 38.3
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Laying exterior concrete blocks from a three-tier tubular welded scaffold",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220922827, 220893432, 220803431), primary historical hazards for this task involve Fall from height. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Fall from height risk during scaffolding involving scaffold (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220922827"
+            ],
+            "verbatim_quote": "He fell 40 feet from the scaffold to a concrete slab below."
+          },
+          {
+            "hazard_summary": "Fall from height risk during scaffolding involving scaffold (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220893432"
+            ],
+            "verbatim_quote": "The employee lost his balance and fell 7-feet onto a concrete lanai below striking the edge of the lanai."
+          },
+          {
+            "hazard_summary": "Fall from height risk during scaffolding involving scaffold (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220803431"
+            ],
+            "verbatim_quote": "The employee lost his balance and fell 7 feet onto a concrete lanai below, striking the edge of the lanai."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 5,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "Exact tubular welded frame scaffold falls"
+      }
+    },
+    {
+      "query_id": "Q06",
+      "trade": "Steel Erection / Rigging",
+      "planned_activity": "Hoisting steel roof trusses with a boom truck crane near overhead 13.8 kV power lines",
+      "retrieved_top_3": [
+        {
+          "record_id": "220931307",
+          "narrative": "At 2:30 p.m. on February 4, 2017, Employee #1 and coworker (crane operator) were tasked with hoisting/rigging operations involving the staging of metal and streetlight poles, on the ground next to their designated pole foundations until fully erected/mounted. While the (coworker) raised the boom of a [Manitowoc C-Series Crane], e.g., boom truck crane, Employee #1's (left foot) remained on the (rim) of the crane's rear wheel, and he then grabbed a metal, streetlight pole with his (right) hand. Afterwards, the hoisting cable (on the boom's topside), contacted high voltage power lines. Employee #1 then suffered immediate electrical shock, fell to the ground and lost consciousness. He sustained an entry wound (palm of hand proximal to right thumb) and an exit wound (topside side of his left big toe), each resulting in 3rd degree burns. Employee #1 was wearing standard PPE, e.g., hard hat, safety glasses, gloves, steel-toed boots, and a reflective class II vest. Employee #1 was trained in \"hoisting and rigging operations\", but not Overhead Power Line Procedures. Employee #1 was transported to the hospital, and then taken to Arrowhead Regional Medical Center. He was admitted and hospitalized for 1 day.",
+          "cause": "Electrocution",
+          "activity": "Lifting/rigging",
+          "equipment_involved": "mobile crane",
+          "missing_control": "PPE",
+          "evidence_span": "Employee #1 then suffered immediate electrical shock, fell to the ground and lost consciousness.",
+          "bm25_score": 32.1937,
+          "dense_score": 0.4602,
+          "rrf_score": 0.03048,
+          "rerank_score": 2.1456,
+          "confidence_pct": 89.5
+        },
+        {
+          "record_id": "220922520",
+          "narrative": "At approximately 11:00 a.m. on January 14, 2017, Employees #1, #2 and #3 were unloading and staging structural metal beams with a boom truck crane. The truck mounted crane was unloading steel beams from an open top container when the boom truck cable touched a high power line causing electrical current to flow down the steel beam into the arms and bodies of Employees #1, #2 and #3, who were on the ground. All three employees were electrocuted.",
+          "cause": "Electrocution",
+          "activity": "Lifting/rigging",
+          "equipment_involved": "mobile crane",
+          "missing_control": "None stated",
+          "evidence_span": "on January 14, 2017, Employees #1, #2 and #3 were unloading and staging structural metal beams with a boom truck crane.",
+          "bm25_score": 26.2602,
+          "dense_score": 0.5064,
+          "rrf_score": 0.03128,
+          "rerank_score": 1.812,
+          "confidence_pct": 86.0
+        },
+        {
+          "record_id": "220883284",
+          "narrative": "At 10:00 a.m. on August 31, 2016, an employee unloading trusses from a delivery truck using a mobile crane. The employee was guiding a load of trusses picked by the crane from the delivery truck and the crane contacted an energized overhead power line. The employee was killed due to electrocution.",
+          "cause": "Electrocution",
+          "activity": "Lifting/rigging",
+          "equipment_involved": "mobile crane",
+          "missing_control": "LOTO/de-energization",
+          "evidence_span": "The employee was guiding a load of trusses picked by the crane from the delivery truck and the crane contacted an energized overhead power line.",
+          "bm25_score": 29.1476,
+          "dense_score": 0.4434,
+          "rrf_score": 0.02932,
+          "rerank_score": 0.7282,
+          "confidence_pct": 67.4
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Hoisting steel roof trusses with a boom truck crane near overhead 13.8 kV power lines",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220931307, 220922520, 220883284), primary historical hazards for this task involve Electrocution. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Electrocution risk during lifting/rigging involving mobile crane (missing control: PPE).",
+            "preventive_control": "Verify task-specific PPE (arc/FR clothing, welding shields, chemical boots/goggles, hard hats) at pre-shift inspection.",
+            "cited_record_ids": [
+              "220931307"
+            ],
+            "verbatim_quote": "Employee #1 then suffered immediate electrical shock, fell to the ground and lost consciousness."
+          },
+          {
+            "hazard_summary": "Electrocution risk during lifting/rigging involving mobile crane (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220922520"
+            ],
+            "verbatim_quote": "on January 14, 2017, Employees #1, #2 and #3 were unloading and staging structural metal beams with a boom truck crane."
+          },
+          {
+            "hazard_summary": "Electrocution risk during lifting/rigging involving mobile crane (missing control: LOTO/de-energization).",
+            "preventive_control": "Apply Lockout/Tagout, verify zero energy state, and establish utility clearance/de-energization before work near energized conductors.",
+            "cited_record_ids": [
+              "220883284"
+            ],
+            "verbatim_quote": "The employee was guiding a load of trusses picked by the crane from the delivery truck and the crane contacted an energized overhead power line."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 5,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "Exact crane / boom truck overhead power-line contacts"
+      }
+    },
+    {
+      "query_id": "Q07",
+      "trade": "Concreting",
+      "planned_activity": "Pumping ready-mix concrete for a 4th floor commercial slab pour",
+      "retrieved_top_3": [
+        {
+          "record_id": "220897078",
+          "narrative": "At approximately 10:35 a.m. on October 17, 2016, a five person crew was pumping concrete for a structural foundation. The crew had been working since 8:00 a.m. and the incident occurred at 9:30 a.m. Employee #1, was filling a five gallon bucket with water from the concrete pumping trucks water tank when he was caught between the singing outrigger that was being pulled in to the side of the pumper truck CIFA K47X/RZ and the truck body. The outrigger pinned the employee's head against the machine causing severe trauma to the head. The employee was killed.",
+          "cause": "Caught in/between",
+          "activity": "Lifting/rigging",
+          "equipment_involved": "none / not specified",
+          "missing_control": "None stated",
+          "evidence_span": "The outrigger pinned the employee's head against the machine causing severe trauma to the head.",
+          "bm25_score": 14.6365,
+          "dense_score": 0.0,
+          "rrf_score": 0.02284,
+          "rerank_score": -5.4371,
+          "confidence_pct": 0.4
+        },
+        {
+          "record_id": "220956221",
+          "narrative": "At 7:15 a.m. on May 15, 2017, an employee was pouring concrete. While pouring concrete, he was placing concrete that had a failure in the concrete pump and the end section fell on the employee. The employee was killed from blunt force injuries to his upper back.",
+          "cause": "Fall from height",
+          "activity": "Concreting",
+          "equipment_involved": "concrete pump",
+          "missing_control": "None stated",
+          "evidence_span": "While pouring concrete, he was placing concrete that had a failure in the concrete pump and the end section fell on the employee.",
+          "bm25_score": 7.4759,
+          "dense_score": 0.3156,
+          "rrf_score": 0.02409,
+          "rerank_score": -6.4242,
+          "confidence_pct": 0.2
+        },
+        {
+          "record_id": "220928378",
+          "narrative": "At 12:00 p.m. on Februarey 1, 2017, Employee #1, employed by a subcontractor at the construction site for an apartment complex, was engaged in carpentry work. He was framing the wall on the 4th floor of the building. Employee #1 fell from the 4th floor to a dirt surface, a fall height of 33 feet. Emergency services were called, and Employee #1 was transported to the hospital. He was admitted and treated for fractures of his back and left wrist.",
+          "cause": "Fall from height",
+          "activity": "Other",
+          "equipment_involved": "none / not specified",
+          "missing_control": "None stated",
+          "evidence_span": "Employee #1 fell from the 4th floor to a dirt surface, a fall height of 33 feet.",
+          "bm25_score": 16.3467,
+          "dense_score": 0.0,
+          "rrf_score": 0.02409,
+          "rerank_score": -6.9197,
+          "confidence_pct": 0.1
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Pumping ready-mix concrete for a 4th floor commercial slab pour",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220897078, 220956221, 220928378), primary historical hazards for this task involve Caught in/between, Fall from height. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Caught in/between risk during lifting/rigging involving none / not specified (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220897078"
+            ],
+            "verbatim_quote": "The outrigger pinned the employee's head against the machine causing severe trauma to the head."
+          },
+          {
+            "hazard_summary": "Fall from height risk during concreting involving concrete pump (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220956221"
+            ],
+            "verbatim_quote": "While pouring concrete, he was placing concrete that had a failure in the concrete pump and the end section fell on the employee."
+          },
+          {
+            "hazard_summary": "Fall from height risk during other involving none / not specified (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220928378"
+            ],
+            "verbatim_quote": "Employee #1 fell from the 4th floor to a dirt surface, a fall height of 33 feet."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 4,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "#1 & #2 concrete pumping incidents; #3 4th-floor framing fall"
+      }
+    },
+    {
+      "query_id": "Q08",
+      "trade": "Welding / Pipefitting",
+      "planned_activity": "Oxy-acetylene torch cutting of structural steel brackets on a mezzanine",
+      "retrieved_top_3": [
+        {
+          "record_id": "220965164",
+          "narrative": "At 10:30 a.m. on March 29, 2017, an employee was prepping his truck next to the worksite and watched an operator take a plate from a hole in the ground. The employee entered the ditch and began cutting bolts of a valve that needed to be replaced by using an oxy/acetylene torch. The employee suffered a second degree burn approximately ? inch long when a piece of hot slag fell onto his left leg and burned through his coveralls. The employee was later hospitalized on April 12, 2017, for a leg infection.",
+          "cause": "Fall from height",
+          "activity": "Excavation",
+          "equipment_involved": "trench wall",
+          "missing_control": "None stated",
+          "evidence_span": "inch long when a piece of hot slag fell onto his left leg and burned through his coveralls.",
+          "bm25_score": 28.3485,
+          "dense_score": 0.3954,
+          "rrf_score": 0.03132,
+          "rerank_score": -0.9081,
+          "confidence_pct": 28.7
+        },
+        {
+          "record_id": "220816896",
+          "narrative": "At 10:57 a.m. on December 14, 2015, an employee was using an oxygen-acetylene cutting torch to cut a boom support stand off of a truck-mounted hole digger. When the employee cut the boom support stand from the truck-mounted hole digger with the cutting torch, the employee's head was crushed between the boom and the truck's headache rack. The boom was not secured before the employee cut the support stand. The suffered from head trauma and was killed.",
+          "cause": "Caught in/between",
+          "activity": "Welding/cutting",
+          "equipment_involved": "welding torch",
+          "missing_control": "None stated",
+          "evidence_span": "on December 14, 2015, an employee was using an oxygen-acetylene cutting torch to cut a boom support stand off of a truck-mounted hole digger.",
+          "bm25_score": 24.762,
+          "dense_score": 0.4524,
+          "rrf_score": 0.03227,
+          "rerank_score": -2.4748,
+          "confidence_pct": 7.8
+        },
+        {
+          "record_id": "220935761",
+          "narrative": "At 10:45 a.m. on February 28, 2017, an employee was working for a firm engaged in commercial and institutional building construction. He was at a job site, and there was a section of mezzanine approximately 1.0 meters wide by 2.4 meters long (40 inches wide by 8 feet long) at the site. It had been pre-cut for removal. It was held in place by approximately 11 existing welds. The employee went up onto the mezzanine to remove guardrail components. Fall protection equipment had been installed and was available for use. The employee had not connected his harness to it. He picked up a guardrail base to remove it from the work area. It weighed approximately 32 kilograms (70 pounds). He then inadvertently stepped onto the pre-cut section of the mezzanine surface. The section welds did not hold. The pre-cut section fell approximately 3 meters (10 feet) to a lower surface level, with the employee landing on top of it. He sustained a fractured hip and elbow and he was hospitalized.",
+          "cause": "Fall from height",
+          "activity": "Other",
+          "equipment_involved": "none / not specified",
+          "missing_control": "Fall protection/harness",
+          "evidence_span": "The pre-cut section fell approximately 3 meters (10 feet) to a lower surface level, with the employee landing on top of it.",
+          "bm25_score": 14.7763,
+          "dense_score": 0.3929,
+          "rrf_score": 0.0224,
+          "rerank_score": -3.2672,
+          "confidence_pct": 3.7
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Oxy-acetylene torch cutting of structural steel brackets on a mezzanine",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220965164, 220816896, 220935761), primary historical hazards for this task involve Fall from height, Caught in/between. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Fall from height risk during excavation involving trench wall (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220965164"
+            ],
+            "verbatim_quote": "inch long when a piece of hot slag fell onto his left leg and burned through his coveralls."
+          },
+          {
+            "hazard_summary": "Caught in/between risk during welding/cutting involving welding torch (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220816896"
+            ],
+            "verbatim_quote": "on December 14, 2015, an employee was using an oxygen-acetylene cutting torch to cut a boom support stand off of a truck-mounted hole digger."
+          },
+          {
+            "hazard_summary": "Fall from height risk during other involving none / not specified (missing control: Fall protection/harness).",
+            "preventive_control": "Enforce 100% tie-off with inspected full-body harnesses, lifelines, and certified anchor points before elevation work.",
+            "cited_record_ids": [
+              "220935761"
+            ],
+            "verbatim_quote": "The pre-cut section fell approximately 3 meters (10 feet) to a lower surface level, with the employee landing on top of it."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 4,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "#1 & #2 oxy-acetylene torch cutting; #3 mezzanine section fall"
+      }
+    },
+    {
+      "query_id": "Q09",
+      "trade": "Glazing / Aerial Lift",
+      "planned_activity": "Installing curtain wall glass panels from a scissor lift beneath ceiling steel joists",
+      "retrieved_top_3": [
+        {
+          "record_id": "220789960",
+          "narrative": "At 12:41 p.m. on August 18, 2015, an employee was working with a crew installing insulated metal wall panels during construction of a new freezer/cooler at a smokehouse. The employee was working from a scissor lift, placing and connecting insulated metal wall panels to a steel structure with temporary bracing. The wind caused the panels to come loose from the temporary bracing and knock over the scissor lift. The exterior building was not yet completely constructed, and the temporary bracing for the panels was not adequate to resist wind loads. The structure collapsed and the employee fell from the scissor lift and he was killed. The employee sustained blunt force trauma.",
+          "cause": "Fall from height",
+          "activity": "Other",
+          "equipment_involved": "scissor lift",
+          "missing_control": "None stated",
+          "evidence_span": "The structure collapsed and the employee fell from the scissor lift and he was killed.",
+          "bm25_score": 35.3716,
+          "dense_score": 0.366,
+          "rrf_score": 0.03279,
+          "rerank_score": 3.9564,
+          "confidence_pct": 98.1
+        },
+        {
+          "record_id": "220865042",
+          "narrative": "At approximately 4:45 p.m. on June 23, 2016, an employee was installing insulation on duct work from a scissor lift. The employee was pinned between the railing of the scissor lift and the upper mezzanine floor. The employee was killed from crushing injuries to the chest and back.",
+          "cause": "Caught in/between",
+          "activity": "Other",
+          "equipment_involved": "scissor lift",
+          "missing_control": "None stated",
+          "evidence_span": "The employee was pinned between the railing of the scissor lift and the upper mezzanine floor.",
+          "bm25_score": 21.9046,
+          "dense_score": 0.2842,
+          "rrf_score": 0.02845,
+          "rerank_score": -0.3112,
+          "confidence_pct": 42.3
+        },
+        {
+          "record_id": "220810972",
+          "narrative": "At 11:15 a.m. on November 16, 2015, Employee #1, employed by a construction contractor, was engaged in interior masonry work at a construction site. He was working from the platform of an elevated scissor lift and installing rigid insulation board. Employee #1 fell from the scissor lift to the concrete floor, a fall height of 25 feet. Employee #1 was killed and he was determined to have sustained head concussion and fractures of the spine and other bones.",
+          "cause": "Fall from height",
+          "activity": "Concreting",
+          "equipment_involved": "scissor lift",
+          "missing_control": "None stated",
+          "evidence_span": "Employee #1 fell from the scissor lift to the concrete floor, a fall height of 25 feet.",
+          "bm25_score": 21.5016,
+          "dense_score": 0.0,
+          "rrf_score": 0.02262,
+          "rerank_score": -1.4816,
+          "confidence_pct": 18.5
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Installing curtain wall glass panels from a scissor lift beneath ceiling steel joists",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220789960, 220865042, 220810972), primary historical hazards for this task involve Fall from height, Caught in/between. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Fall from height risk during other involving scissor lift (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220789960"
+            ],
+            "verbatim_quote": "The structure collapsed and the employee fell from the scissor lift and he was killed."
+          },
+          {
+            "hazard_summary": "Caught in/between risk during other involving scissor lift (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220865042"
+            ],
+            "verbatim_quote": "The employee was pinned between the railing of the scissor lift and the upper mezzanine floor."
+          },
+          {
+            "hazard_summary": "Fall from height risk during concreting involving scissor lift (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220810972"
+            ],
+            "verbatim_quote": "Employee #1 fell from the scissor lift to the concrete floor, a fall height of 25 feet."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 4,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "All 3 scissor-lift wall/duct panel work (#2 pinned at ceiling)"
+      }
+    },
+    {
+      "query_id": "Q10",
+      "trade": "Highway / Paving",
+      "planned_activity": "Checking asphalt grade behind backing dump trucks in an active highway lane",
+      "retrieved_top_3": [
+        {
+          "record_id": "220835144",
+          "narrative": "At 11:50 am on December 9, 2015, a crew of 12 to 15 employees of an asphalt paving contractor were paving a rural single lane road running parallel to a single railroad track with a perpendicular road across the track. Dump trucks were backing from a highway onto a side road to deliver new asphalt to the paving crew. Truck drivers had to back up because turning around in the church parking lot nearby would cause damage to the lot and the employer would be responsible for repairs. Employee #1 was backing a dump truck over the railroad on the narrow single lane road and was struck on the passenger side by a train traveling 36 mph. Employees saw the train coming around a bend towards the truck and tried to get the attention of the truck driver. The train blew the horn two times, but it is believed the driver was not able to hear the horn over the truck's engine. The train struck the dump truck on the passenger side and pushed the truck approximately 40 feet before stopping. The employee was killed from blunt force trauma from the impact of the train.",
+          "cause": "Other",
+          "activity": "Other",
+          "equipment_involved": "dump truck",
+          "missing_control": "None stated",
+          "evidence_span": "The train struck the dump truck on the passenger side and pushed the truck approximately 40 feet before stopping.",
+          "bm25_score": 26.8856,
+          "dense_score": 0.3362,
+          "rrf_score": 0.02938,
+          "rerank_score": 2.1092,
+          "confidence_pct": 89.2
+        },
+        {
+          "record_id": "220805428",
+          "narrative": "At 9:45 a.m. on October 21, 2015, Employee #1, asphalt paver operator, was walking along the side of an asphalt paver driven by a coworker (dump truck driver). The coworker held onto the grab bar on the screed end to check the asphalt. The bed of the dump truck connected to the paver, by arms that are attached to its rear wheels, and move as one unit. When Employee #1 stopped the asphalt paver, the dump truck was under an overhead power line. Employee #1 then signaled to his coworker to raise the truck bed to dump more asphalt into the asphalt paver. The raised bed of the dump truck either directly contacted the power lines, or came near enough to produce an arc, between the power line and the raised bed. The resulting current traveled through to the truck, the asphalt paver, and killed/burned Employee #1.",
+          "cause": "Electrocution",
+          "activity": "Concreting",
+          "equipment_involved": "dump truck",
+          "missing_control": "None stated",
+          "evidence_span": "Employee #1 then signaled to his coworker to raise the truck bed to dump more asphalt into the asphalt paver.",
+          "bm25_score": 17.5333,
+          "dense_score": 0.359,
+          "rrf_score": 0.02858,
+          "rerank_score": 1.2664,
+          "confidence_pct": 78.0
+        },
+        {
+          "record_id": "220868772",
+          "narrative": "At 3:30 p.m. on July 12, 2016, Employees #1 and #2 were working for a firm that engaged in highway, street, and bridge construction. They were at a highway construction site in Augusta County, VA. Employee #1 relieved a flagger of his duties on the northbound lane of Route 11. Employee #2 was stationed approximately in the middle of the intersection of Route 11 and Route 340. He was there to spot or direct flaggers. Employee #2 was assisting Employee #1 in directing four flaggers. Employee #2 was stationed approximately 1.5 meters (5 feet) from a dump truck and was assisting Employee #1 with directing the flaggers. The dump truck was a 2008 International dump truck. Employee #1, who was in charge of the flaggers, crossed behind the dump truck in order to resume duties beside Employee #2. Two skid-steer loaders, such as Bobcats, were cleaning up a previous milling operation. The operators were taking their loads to the dump truck. The dump truck was stationed near the southbound lane of Route 11. One of the skid-steer loader operators finished dumping his load. As he turned to go get another load, he motioned the dump truck to back up. While the skid-steer loader operator proceeded north to continue cleaning up, the dump truck\u0019s driver backed up approximately 15.2 to 18.3 meters (50 to 60 feet). Both Employees #1 and #2 were stationed approximately 1.5 meters (5 feet) from the dump truck and between two lines of cones. They were run over as the truck backed up. It is not known if one of the Employees tripped over the 50-millimeter (2-inch) lip between the milling lane and the old asphalt and then stumbled into the other Employee. Employee #1's head and upper shoulders were backed over by the dump truck. Employee #2's upper body and waist area were backed over by dump truck. Both Employees died at the scene.",
+          "cause": "Struck by object",
+          "activity": "Other",
+          "equipment_involved": "dump truck",
+          "missing_control": "None stated",
+          "evidence_span": "It is not known if one of the Employees tripped over the 50-millimeter (2-inch) lip between the milling lane and the old asphalt and then stumbled into the other Employee.",
+          "bm25_score": 20.8775,
+          "dense_score": 0.0,
+          "rrf_score": 0.02308,
+          "rerank_score": 0.5835,
+          "confidence_pct": 64.2
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Checking asphalt grade behind backing dump trucks in an active highway lane",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220835144, 220805428, 220868772), primary historical hazards for this task involve Other, Electrocution, Struck by object. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Other risk during other involving dump truck (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220835144"
+            ],
+            "verbatim_quote": "The train struck the dump truck on the passenger side and pushed the truck approximately 40 feet before stopping."
+          },
+          {
+            "hazard_summary": "Electrocution risk during concreting involving dump truck (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220805428"
+            ],
+            "verbatim_quote": "Employee #1 then signaled to his coworker to raise the truck bed to dump more asphalt into the asphalt paver."
+          },
+          {
+            "hazard_summary": "Struck by object risk during other involving dump truck (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220868772"
+            ],
+            "verbatim_quote": "It is not known if one of the Employees tripped over the 50-millimeter (2-inch) lip between the milling lane and the old asphalt and then stumbled into the other Employee."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 4,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "All 3 asphalt paving / dump truck incidents (#1 train strike)"
+      }
+    },
+    {
+      "query_id": "Q11",
+      "trade": "Rebar / Ironwork",
+      "planned_activity": "Bending and placing pre-tied rebar cages on a multi-family foundation mat",
+      "retrieved_top_3": [
+        {
+          "record_id": "220960082",
+          "narrative": "At 12:30 p.m. on May 30, 2017, an employee was attempting to pull a steel mat back to the form so it could be tied into place. He had double wrapped the tie wire around the steel, and was using a 2 by 4 for leverage. He was tied off with one of his lanyards and his positioning hook. Both items were attached to the same location on the vertical bar beneath the first horizontal bar. The 2 by 4 snapped causing the employee to lose balance and fall backwards. The force from the board breaking and the employee falling backwards pulled upwards on the attachment point breaking the wires which were tied around the rebar. This forced the horizontal bar upward allowing the positioning hook and lanyard to slip off the vertical and horizontal steel rebar. The employee fell approximately 21 feet and was killed from head and internal injuries.",
+          "cause": "Fall from height",
+          "activity": "Concreting",
+          "equipment_involved": "rebar",
+          "missing_control": "Fall protection/harness",
+          "evidence_span": "The employee fell approximately 21 feet and was killed from head and internal injuries.",
+          "bm25_score": 26.0204,
+          "dense_score": 0.3201,
+          "rrf_score": 0.03175,
+          "rerank_score": -2.4834,
+          "confidence_pct": 7.7
+        },
+        {
+          "record_id": "220921217",
+          "narrative": "At 9:45 a.m. on January 10, 2017, Employee #1, employed by a masonry supplier, was operating a KRB 11H rebar bending machine to bend various types of rebar. He was adjusting a rebar when he stepped on the bending machine's activation pedal. A finger on his right hand became caught in a rotating part. Emergency services were called, and Employee #1 was transported to the hospital. He was admitted and treated for the amputation of a fingertip. During the subsequent investigation, initial information indicated there were no guards at the rebar bending machine's point of entry.",
+          "cause": "Caught in/between",
+          "activity": "Concreting",
+          "equipment_involved": "rebar",
+          "missing_control": "None stated",
+          "evidence_span": "During the subsequent investigation, initial information indicated there were no guards at the rebar bending machine's point of entry.",
+          "bm25_score": 26.9083,
+          "dense_score": 0.2819,
+          "rrf_score": 0.02991,
+          "rerank_score": -5.1551,
+          "confidence_pct": 0.6
+        },
+        {
+          "record_id": "220929301",
+          "narrative": "At approximately 6:15 a.m. on December 14, 2016, Employee #1 was using a bending machine to bend rebar. He was not trained well in the machine's operation and the machine was not adequately guarded. The machine was activated by a foot switch and only stopped when the cycle was completed or when an emergency stop switch was activated. Employee #1 activated the machine while he was adjusting the rebar and his right index finger was caught in the rotating turret. Employee #1'\u0019s right index finger was amputated. Employee #1 was not hospitalized.",
+          "cause": "Caught in/between",
+          "activity": "Concreting",
+          "equipment_involved": "rebar",
+          "missing_control": "None stated",
+          "evidence_span": "Employee #1 activated the machine while he was adjusting the rebar and his right index finger was caught in the rotating turret.",
+          "bm25_score": 20.5267,
+          "dense_score": 0.0,
+          "rrf_score": 0.02332,
+          "rerank_score": -5.4125,
+          "confidence_pct": 0.4
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Bending and placing pre-tied rebar cages on a multi-family foundation mat",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220960082, 220921217, 220929301), primary historical hazards for this task involve Fall from height, Caught in/between. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Fall from height risk during concreting involving rebar (missing control: Fall protection/harness).",
+            "preventive_control": "Enforce 100% tie-off with inspected full-body harnesses, lifelines, and certified anchor points before elevation work.",
+            "cited_record_ids": [
+              "220960082"
+            ],
+            "verbatim_quote": "The employee fell approximately 21 feet and was killed from head and internal injuries."
+          },
+          {
+            "hazard_summary": "Caught in/between risk during concreting involving rebar (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220921217"
+            ],
+            "verbatim_quote": "During the subsequent investigation, initial information indicated there were no guards at the rebar bending machine's point of entry."
+          },
+          {
+            "hazard_summary": "Caught in/between risk during concreting involving rebar (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220929301"
+            ],
+            "verbatim_quote": "Employee #1 activated the machine while he was adjusting the rebar and his right index finger was caught in the rotating turret."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 5,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "#1 tying rebar mat; #2 & #3 rebar bending machines"
+      }
+    },
+    {
+      "query_id": "Q12",
+      "trade": "Residential Roofing",
+      "planned_activity": "Carrying shingle bundles up a 24 ft aluminum extension ladder onto a pitched residential roof",
+      "retrieved_top_3": [
+        {
+          "record_id": "220815617",
+          "narrative": "At 3:30 p.m. on December 6, 2015, a roofer was spreading aluminum fiber coating on the roof of a row home while standing on a 28 foot tall aluminum ladder using a 10 foot long aluminum extension pole with a brush head attached on the end. The employee made contact with overhead 7,200 volt powerlines with the 10-foot extension pole while working on the roof and fell on to a concrete sidewalk. The employee was electrocuted",
+          "cause": "Fall from height",
+          "activity": "Roofing",
+          "equipment_involved": "ladder",
+          "missing_control": "None stated",
+          "evidence_span": "The employee made contact with overhead 7,200 volt powerlines with the 10-foot extension pole while working on the roof and fell on to a concrete sidewalk.",
+          "bm25_score": 26.6745,
+          "dense_score": 0.5749,
+          "rrf_score": 0.03227,
+          "rerank_score": 1.1172,
+          "confidence_pct": 75.3
+        },
+        {
+          "record_id": "220870802",
+          "narrative": "At approximately 12:00 p.m. on April 27, 2016, Employee #1 was working on a masonry wall of a residential building. He used a Werner Model MT-13 aluminum Type 1A Telescoping Multi-ladder to access the roof of the home. He was carrying a medium size tool bag with him as he climbed the ladder. While transitioning from the top ladder step to the roof, he struck his head on a small 34 in. wall on the building\u0019s north side. Employee #1 fell backwards and landed approximately 8 ft from the ladder. He suffered unspecified internal bleeding. Employee #1 was transported to a medical center, where he died. center, where he died.",
+          "cause": "Fall from height",
+          "activity": "Roofing",
+          "equipment_involved": "ladder",
+          "missing_control": "None stated",
+          "evidence_span": "While transitioning from the top ladder step to the roof, he struck his head on a small 34 in.",
+          "bm25_score": 27.4828,
+          "dense_score": 0.0,
+          "rrf_score": 0.02409,
+          "rerank_score": 0.7693,
+          "confidence_pct": 68.3
+        },
+        {
+          "record_id": "220909329",
+          "narrative": "At approximately 3:45 p.m. on October 11, 2016, an employee was egressing from the roof of a single family home using the lower 12 ft section of a 24-foot extension ladder. The employee lost balance while egressing from a roof and fell 9-feet 1-inch to a lower asphalt level. The employee received contusions and fracture to skull and was killed.",
+          "cause": "Fall from height",
+          "activity": "Roofing",
+          "equipment_involved": "extension ladder",
+          "missing_control": "None stated",
+          "evidence_span": "The employee lost balance while egressing from a roof and fell 9-feet 1-inch to a lower asphalt level.",
+          "bm25_score": 26.9533,
+          "dense_score": 0.5311,
+          "rrf_score": 0.03128,
+          "rerank_score": 0.4193,
+          "confidence_pct": 60.3
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Carrying shingle bundles up a 24 ft aluminum extension ladder onto a pitched residential roof",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220815617, 220870802, 220909329), primary historical hazards for this task involve Fall from height. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Fall from height risk during roofing involving ladder (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220815617"
+            ],
+            "verbatim_quote": "The employee made contact with overhead 7,200 volt powerlines with the 10-foot extension pole while working on the roof and fell on to a concrete sidewalk."
+          },
+          {
+            "hazard_summary": "Fall from height risk during roofing involving ladder (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220870802"
+            ],
+            "verbatim_quote": "While transitioning from the top ladder step to the roof, he struck his head on a small 34 in."
+          },
+          {
+            "hazard_summary": "Fall from height risk during roofing involving extension ladder (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220909329"
+            ],
+            "verbatim_quote": "The employee lost balance while egressing from a roof and fell 9-feet 1-inch to a lower asphalt level."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 5,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "#1 roofer on 28-ft aluminum ladder; #2 & #3 roof ladder access"
+      }
+    },
+    {
+      "query_id": "Q13",
+      "trade": "Interior Finish / Plastering",
+      "planned_activity": "Skim-coating lobby ceiling from a rolling baker scaffold over concrete floor",
+      "retrieved_top_3": [
+        {
+          "record_id": "220864953",
+          "narrative": "At 12:30 p.m. on June 29, 2016, an employee was caulking while positioned on a baker scaffold. The employee fell from the scaffold approximately 5 to 6 feet to the concrete floor, suffered a head injury and was killed.",
+          "cause": "Fall from height",
+          "activity": "Scaffolding",
+          "equipment_involved": "scaffold",
+          "missing_control": "None stated",
+          "evidence_span": "The employee fell from the scaffold approximately 5 to 6 feet to the concrete floor, suffered a head injury and was killed.",
+          "bm25_score": 26.0186,
+          "dense_score": 0.3895,
+          "rrf_score": 0.03252,
+          "rerank_score": 0.8267,
+          "confidence_pct": 69.6
+        },
+        {
+          "record_id": "220934749",
+          "narrative": "At 10:30 a.m. on February 22, 2017, an employee was dismantling the top of a rolling scaffold in preparation for relocating it to another area. As he was standing on the scaffolds built in ladder and removed the top rails of the scaffold, he lost his balance and fell 18 feet to the concrete floor below. He suffered multiple bruises and contusions as a result.",
+          "cause": "Fall from height",
+          "activity": "Scaffolding",
+          "equipment_involved": "ladder",
+          "missing_control": "None stated",
+          "evidence_span": "As he was standing on the scaffolds built in ladder and removed the top rails of the scaffold, he lost his balance and fell 18 feet to the concrete floor below.",
+          "bm25_score": 19.122,
+          "dense_score": 0.3683,
+          "rrf_score": 0.03077,
+          "rerank_score": 0.6538,
+          "confidence_pct": 65.8
+        },
+        {
+          "record_id": "220817043",
+          "narrative": "At 4:00 p.m. on December 10, 2015 Employee #1 was working alone hanging drywall from a mobile interior scaffold inside a room of a building. When last seen, Employee #1 was on the scaffold platform approximately 5.7 feet above the concrete floor. The employee was screwing drywall to the wall using an electric screw gun. A coworker, working in another room, heard Employee #1 yell and then heard a crash. The coworker found Employee #1 unconscious on the floor with a small pool of blood around his head. The scaffold was tipped over and was partially on top of Employee #1. The coworker called emergency medical service (EMS) and waited for EMS. The EMS transported Employee #1 to the hospital. Employee #1 died at the hospital on December 16, 2015 from craniocerebral injuries.",
+          "cause": "Other",
+          "activity": "Scaffolding",
+          "equipment_involved": "scaffold",
+          "missing_control": "None stated",
+          "evidence_span": "When last seen, Employee #1 was on the scaffold platform approximately 5.7 feet above the concrete floor.",
+          "bm25_score": 16.6073,
+          "dense_score": 0.0,
+          "rrf_score": 0.02158,
+          "rerank_score": -0.1116,
+          "confidence_pct": 47.2
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Skim-coating lobby ceiling from a rolling baker scaffold over concrete floor",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220864953, 220934749, 220817043), primary historical hazards for this task involve Fall from height, Other. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Fall from height risk during scaffolding involving scaffold (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220864953"
+            ],
+            "verbatim_quote": "The employee fell from the scaffold approximately 5 to 6 feet to the concrete floor, suffered a head injury and was killed."
+          },
+          {
+            "hazard_summary": "Fall from height risk during scaffolding involving ladder (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220934749"
+            ],
+            "verbatim_quote": "As he was standing on the scaffolds built in ladder and removed the top rails of the scaffold, he lost his balance and fell 18 feet to the concrete floor below."
+          },
+          {
+            "hazard_summary": "Other risk during scaffolding involving scaffold (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220817043"
+            ],
+            "verbatim_quote": "When last seen, Employee #1 was on the scaffold platform approximately 5.7 feet above the concrete floor."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 5,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "Exact rolling/baker interior scaffold falls"
+      }
+    },
+    {
+      "query_id": "Q14",
+      "trade": "Concrete Finishing",
+      "planned_activity": "Kneeling to hand-trowel wet ready-mix concrete slab for an industrial warehouse",
+      "retrieved_top_3": [
+        {
+          "record_id": "220815021",
+          "narrative": "On October 21, 2015, Employee #1 and three coworkers of a roofing contractor were installing Thermoplastic Polyolefin (TPO) onto the flat roof of a single story, warehouse building. At approximately, 10:15 a.m., Employee #1 walked towards the South East, front side of the building, to obtain stored foam insulation for installation. After standing on top of a (5 feet by 5 feet), 13 inch high, domed top, white (acrylic) skylight, Employee #1 then fell 25 feet to the concrete slab below and sustained blunt force trauma to the head. Employee #1 died during transport to the hospital.",
+          "cause": "Fall from height",
+          "activity": "Roofing",
+          "equipment_involved": "skylight",
+          "missing_control": "None stated",
+          "evidence_span": "After standing on top of a (5 feet by 5 feet), 13 inch high, domed top, white (acrylic) skylight, Employee #1 then fell 25 feet to the concrete slab below and sustained blunt force trauma to the head.",
+          "bm25_score": 14.0537,
+          "dense_score": 0.0,
+          "rrf_score": 0.02178,
+          "rerank_score": -4.8723,
+          "confidence_pct": 0.8
+        },
+        {
+          "record_id": "220882088",
+          "narrative": "At 9:30 a.m. on April 8, 2016, an employee was placing wet concrete when the floor collapsed because it was not properly braced. The employee fell and was struck by debris. The employee was injured and hospitalized for their injuries.",
+          "cause": "Fall from height",
+          "activity": "Concreting",
+          "equipment_involved": "none / not specified",
+          "missing_control": "None stated",
+          "evidence_span": "The employee fell and was struck by debris.",
+          "bm25_score": 12.0747,
+          "dense_score": 0.3967,
+          "rrf_score": 0.02409,
+          "rerank_score": -5.1732,
+          "confidence_pct": 0.6
+        },
+        {
+          "record_id": "220946156",
+          "narrative": "At 1:30 a.m. on March 22, 2017, Employee #1 was standing on a conveyor belt, filling 300 pound bags of concrete mix. The employee's foot became caught between the conveyor and a dead roller. Employee #1 sustained a severe sprain to his left foot, severe swelling, and cellulitis to his lower leg.",
+          "cause": "Caught in/between",
+          "activity": "Concreting",
+          "equipment_involved": "none / not specified",
+          "missing_control": "None stated",
+          "evidence_span": "The employee's foot became caught between the conveyor and a dead roller.",
+          "bm25_score": 11.8923,
+          "dense_score": 0.3615,
+          "rrf_score": 0.02308,
+          "rerank_score": -6.4721,
+          "confidence_pct": 0.2
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Kneeling to hand-trowel wet ready-mix concrete slab for an industrial warehouse",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220815021, 220882088, 220946156), primary historical hazards for this task involve Fall from height, Caught in/between. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Fall from height risk during roofing involving skylight (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220815021"
+            ],
+            "verbatim_quote": "After standing on top of a (5 feet by 5 feet), 13 inch high, domed top, white (acrylic) skylight, Employee #1 then fell 25 feet to the concrete slab below and sustained blunt force trauma to the head."
+          },
+          {
+            "hazard_summary": "Fall from height risk during concreting involving none / not specified (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220882088"
+            ],
+            "verbatim_quote": "The employee fell and was struck by debris."
+          },
+          {
+            "hazard_summary": "Caught in/between risk during concreting involving none / not specified (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220946156"
+            ],
+            "verbatim_quote": "The employee's foot became caught between the conveyor and a dead roller."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 2,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "#1 off-topic TPO skylight; #2 & #3 match wet concrete/mixing"
+      }
+    },
+    {
+      "query_id": "Q15",
+      "trade": "Formwork Stripping",
+      "planned_activity": "Stripping vertical wall formwork panels and carrying ply sheets across cluttered slab",
+      "retrieved_top_3": [
+        {
+          "record_id": "220916480",
+          "narrative": "At 8:30 a.m. on December 23, 2016, an employee was stripping titan slab formwork from an aluminum forms system. The employee fell while working at the edge of a shaft which was protected by guardrail but somehow the employee fell in spite of this. The employee was killed from blunt injuries to head, neck and torso.",
+          "cause": "Fall from height",
+          "activity": "Shuttering/formwork",
+          "equipment_involved": "formwork",
+          "missing_control": "Guardrails/edge protection",
+          "evidence_span": "The employee fell while working at the edge of a shaft which was protected by guardrail but somehow the employee fell in spite of this.",
+          "bm25_score": 25.5049,
+          "dense_score": 0.3143,
+          "rrf_score": 0.03154,
+          "rerank_score": -1.9788,
+          "confidence_pct": 12.1
+        },
+        {
+          "record_id": "220931786",
+          "narrative": "At 1:00 p.m. on February 14, 2017, an employee was installing prefabricated metal formwork for cast-in place concrete construction. As he climbed about 5.33 feet of the vertical formwork wall, where he fell and sustained bruising on his back. The employee was hospitalized and treated for his injury.",
+          "cause": "Fall from height",
+          "activity": "Shuttering/formwork",
+          "equipment_involved": "formwork",
+          "missing_control": "None stated",
+          "evidence_span": "As he climbed about 5.33 feet of the vertical formwork wall, where he fell and sustained bruising on his back.",
+          "bm25_score": 23.9143,
+          "dense_score": 0.291,
+          "rrf_score": 0.03002,
+          "rerank_score": -3.6512,
+          "confidence_pct": 2.5
+        },
+        {
+          "record_id": "220930887",
+          "narrative": "At 8:30 a.m. on February 8, 2017, an employee and his coworkers installed a concrete storm water management riser in a water retention pond. The footing for a 2-foot, tall riser was poured, and the formwork was then installed for the riser's side walls and supports. A double (2 inch by 4 inch) horizontal walers with vertical \"stiffback\" boards for bracing was installed. After the employee stood, on a 3 1/2 inch wide \"waler\", he then slipped and fell 10 feet down to a mud and gravel surface, landing on his feet and back. Afterwards, the employee sustained 2 fractured ribs and a back injury. He was hospitalized and then released the next day.",
+          "cause": "Fall from height",
+          "activity": "Shuttering/formwork",
+          "equipment_involved": "formwork",
+          "missing_control": "None stated",
+          "evidence_span": "After the employee stood, on a 3 1/2 inch wide \"waler\", he then slipped and fell 10 feet down to a mud and gravel surface, landing on his feet and back.",
+          "bm25_score": 16.9585,
+          "dense_score": 0.0,
+          "rrf_score": 0.02357,
+          "rerank_score": -7.1132,
+          "confidence_pct": 0.1
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Stripping vertical wall formwork panels and carrying ply sheets across cluttered slab",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220916480, 220931786, 220930887), primary historical hazards for this task involve Fall from height. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Fall from height risk during shuttering/formwork involving formwork (missing control: Guardrails/edge protection).",
+            "preventive_control": "Install standard top rails, midrails, toeboards, skylight covers, and secure all ladders at top/bottom with 3-point contact.",
+            "cited_record_ids": [
+              "220916480"
+            ],
+            "verbatim_quote": "The employee fell while working at the edge of a shaft which was protected by guardrail but somehow the employee fell in spite of this."
+          },
+          {
+            "hazard_summary": "Fall from height risk during shuttering/formwork involving formwork (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220931786"
+            ],
+            "verbatim_quote": "As he climbed about 5.33 feet of the vertical formwork wall, where he fell and sustained bruising on his back."
+          },
+          {
+            "hazard_summary": "Fall from height risk during shuttering/formwork involving formwork (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220930887"
+            ],
+            "verbatim_quote": "After the employee stood, on a 3 1/2 inch wide \"waler\", he then slipped and fell 10 feet down to a mud and gravel surface, landing on his feet and back."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 5,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "All 3 formwork stripping/installation falls"
+      }
+    },
+    {
+      "query_id": "Q16",
+      "trade": "Earthmoving",
+      "planned_activity": "Using an excavator to lift steel trench plates next to roadside utility poles",
+      "retrieved_top_3": [
+        {
+          "record_id": "220922652",
+          "narrative": "At 1:00 p.m. on January 11, 2017, Employee #1 and Coworkers #1 and #2, employed by a construction company, were part of a pipe crew installing a 6-inch sludge line in an excavated trench at a sewer/water treatment plant. Employee #1 was in the trench, which measured 13 feet 2 inches deep where the work was to be performed. Coworker #1 was operating a CAT 214 excavator. Coworker #1 used the excavator and a chain to lift an 8-foot by 10-foot, 3,200-pound steel road plate into the trench. The plate was to be used as protection from shifting soil and cave-ins. Coworker #1 toed-in the bottom of the plate approximately 2 feet into the soil at the bottom of the trench. He then moved the excavator away from the trench to reduce the weight on the ground directly adjacent to the trench. The plate was positioned vertically in the trench for approximately 7 minutes when Employee #1 climbed into the trench. Coworker #2, the lead man on the crew, was at the top of the trench. He turned away from the trench to pick up a 4-inch by 4-inch steel tube strut to be used as bracing for the steel plate. Coworker #2 was going to hand the strut down to the laborer for installation. The steel road plate began tipping over toward Employee #1. The plate fell on Employee #1, pinning him in the trench between the ground/concrete structure and the plate. Emergency services were called, and Employee #1 was transported to the hospital. He was admitted and treated for crushing injuries to his back. Employee #1 was placed into a medically induced coma while medical personnel monitored the status of his pancreas. Employee #1 underwent surgery involving vein/artery grafting.",
+          "cause": "Trench/cave-in",
+          "activity": "Excavation",
+          "equipment_involved": "excavator",
+          "missing_control": "None stated",
+          "evidence_span": "The plate fell on Employee #1, pinning him in the trench between the ground/concrete structure and the plate.",
+          "bm25_score": 24.6838,
+          "dense_score": 0.5852,
+          "rrf_score": 0.03252,
+          "rerank_score": 1.7372,
+          "confidence_pct": 85.0
+        },
+        {
+          "record_id": "220942916",
+          "narrative": "At approximately 2:00 p.m. on March 29, 2017, a pedestrian sat on a side walk next to a trench box, 10 foot by 10 foot, weighing approximately 4,000 pounds. He had been warned earlier to stay out of the area. An excavator knocked over the trench box which crushed and killed the pedestrian.",
+          "cause": "Trench/cave-in",
+          "activity": "Excavation",
+          "equipment_involved": "excavator",
+          "missing_control": "Trench shoring",
+          "evidence_span": "on March 29, 2017, a pedestrian sat on a side walk next to a trench box, 10 foot by 10 foot, weighing approximately 4,000 pounds.",
+          "bm25_score": 25.0182,
+          "dense_score": 0.0,
+          "rrf_score": 0.02409,
+          "rerank_score": -2.3765,
+          "confidence_pct": 8.5
+        },
+        {
+          "record_id": "220899348",
+          "narrative": "At 3:16 p.m. on October 25, 2016, an employee was working from a non-insulated bucket of a truck-mounted articulating telescopic aerial lift and pulling telecommunications strand with a pulling eye mounted on the bucket in order to connect the strand to a utility pole. The employee was electrocuted after something made contact with an overhead power line. The telecommunications strand was being installed 55 inches below the neutral conductor on utility poles. While installing the strand, the employee used a chain saw to trim trees in order to pull the strand through. The truck was operated by a ground hand and the employees communicated by using a two-way voice communication system from the cab to the bucket. While traveling southbound, the employee instructed the truck driver to stop. The truck driver stopped the truck and then heard two loud bangs and saw a flash of light. The employee caught fire. The truck driver used the controls at the back of the truck to lower the lift and used a fire extinguisher to put out the fire. Something had made contact with the overhead power line (14,400 volts phase to ground, 24,900 volts phase to phase). It could not be determined if the employee or the aerial lift made contact with the power line.",
+          "cause": "Electrocution",
+          "activity": "Other",
+          "equipment_involved": "aerial lift",
+          "missing_control": "LOTO/de-energization",
+          "evidence_span": "The employee caught fire.",
+          "bm25_score": 21.5981,
+          "dense_score": 0.0,
+          "rrf_score": 0.02308,
+          "rerank_score": -2.4471,
+          "confidence_pct": 8.0
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Using an excavator to lift steel trench plates next to roadside utility poles",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220922652, 220942916, 220899348), primary historical hazards for this task involve Trench/cave-in, Electrocution. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Trench/cave-in risk during excavation involving excavator (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220922652"
+            ],
+            "verbatim_quote": "The plate fell on Employee #1, pinning him in the trench between the ground/concrete structure and the plate."
+          },
+          {
+            "hazard_summary": "Trench/cave-in risk during excavation involving excavator (missing control: Trench shoring).",
+            "preventive_control": "Install engineered trench boxes, hydraulic shoring, or OSHA-compliant sloping/benching and inspect soil conditions before entry.",
+            "cited_record_ids": [
+              "220942916"
+            ],
+            "verbatim_quote": "on March 29, 2017, a pedestrian sat on a side walk next to a trench box, 10 foot by 10 foot, weighing approximately 4,000 pounds."
+          },
+          {
+            "hazard_summary": "Electrocution risk during other involving aerial lift (missing control: LOTO/de-energization).",
+            "preventive_control": "Apply Lockout/Tagout, verify zero energy state, and establish utility clearance/de-energization before work near energized conductors.",
+            "cited_record_ids": [
+              "220899348"
+            ],
+            "verbatim_quote": "The employee caught fire."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 4,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "#1 trench plate pin; #2 excavator/trench box; #3 utility pole"
+      }
+    },
+    {
+      "query_id": "Q17",
+      "trade": "Crane Operations",
+      "planned_activity": "Setting precast wall panels with a mobile crane on soft compacted backfill",
+      "retrieved_top_3": [
+        {
+          "record_id": "220809495",
+          "narrative": "On November 3, 2015, Employee #1 and Coworkers #1, #2, and #3, employed by a wall systems company, were working in the area of a flatbed trailer loaded with precast concrete wall panels. Employee #1 was on the ground along the passenger side of the trailer and picking up small pieces of blue board insulation that had been used as spacers between the concrete wall panels. Coworker #1 was standing on the flatbed. Coworker #2 was operating a crane. Coworker #3 was at a second vehicle being loaded with concrete panels for transport to a residential construction site. Coworker #2 used the crane to lift a wall panel from the driver's side of the trailer and carry it over to the second vehicle. As Coworker #2 set the panel on the second vehicle, Coworker #1 heard a \"thump\" sound come from the passenger side of the trailer. He looked in that direction and saw a concrete panel on the ground, with one of the panel's corners elevated off the ground. Coworker #1 did not see Employee #1. Coworker #1 yelled for help from Coworkers #2 and #3. Coworker #1 discovered Employee #1 trapped under the panel. Coworker #1 began lifting a corner of the panel by hand. Coworkers #2 and #3 joined in, and together the three coworkers lifted the panel sufficiently for Employee #1 to crawl out. Emergency services were called. When they arrived, Employee #1 was talking but having difficulty breathing. Employee #1 lost consciousness, and the emergency personnel started CPR. They were unable to revive Employee #1, who died at the work site.",
+          "cause": "Other",
+          "activity": "Lifting/rigging",
+          "equipment_involved": "crane",
+          "missing_control": "None stated",
+          "evidence_span": "Coworker #3 was at a second vehicle being loaded with concrete panels for transport to a residential construction site.",
+          "bm25_score": 22.1302,
+          "dense_score": 0.4336,
+          "rrf_score": 0.03252,
+          "rerank_score": -0.3125,
+          "confidence_pct": 42.2
+        },
+        {
+          "record_id": "220957666",
+          "narrative": "At 4:00 p.m. on May 17, 2017, an employee was standing on a scaffold system while signaling a crane to place pre-fab roof panels into place. The scaffold was unguarded and the employee fell to the ground, suffering internal injuries and a lacerated heart, resulting in his death.",
+          "cause": "Fall from height",
+          "activity": "Scaffolding",
+          "equipment_involved": "scaffold",
+          "missing_control": "None stated",
+          "evidence_span": "The scaffold was unguarded and the employee fell to the ground, suffering internal injuries and a lacerated heart, resulting in his death.",
+          "bm25_score": 15.2008,
+          "dense_score": 0.3549,
+          "rrf_score": 0.02861,
+          "rerank_score": -1.3481,
+          "confidence_pct": 20.6
+        },
+        {
+          "record_id": "220868384",
+          "narrative": "At 9:30 a.m. on July 14, 2017, an employee was working for a manufacturer of concrete products. He was placing a precast communication vault into an excavation. He was working from a crane. The excavation\u0019s wall caved in. The employee was thrown from the crane. He fell from a height into the excavation. Then he was struck by precast concrete rings and was killed.",
+          "cause": "Fall from height",
+          "activity": "Lifting/rigging",
+          "equipment_involved": "crane",
+          "missing_control": "None stated",
+          "evidence_span": "Then he was struck by precast concrete rings and was killed.",
+          "bm25_score": 22.9858,
+          "dense_score": 0.3161,
+          "rrf_score": 0.0311,
+          "rerank_score": -5.0322,
+          "confidence_pct": 0.6
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Setting precast wall panels with a mobile crane on soft compacted backfill",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220809495, 220957666, 220868384), primary historical hazards for this task involve Other, Fall from height. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Other risk during lifting/rigging involving crane (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220809495"
+            ],
+            "verbatim_quote": "Coworker #3 was at a second vehicle being loaded with concrete panels for transport to a residential construction site."
+          },
+          {
+            "hazard_summary": "Fall from height risk during scaffolding involving scaffold (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220957666"
+            ],
+            "verbatim_quote": "The scaffold was unguarded and the employee fell to the ground, suffering internal injuries and a lacerated heart, resulting in his death."
+          },
+          {
+            "hazard_summary": "Fall from height risk during lifting/rigging involving crane (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220868384"
+            ],
+            "verbatim_quote": "Then he was struck by precast concrete rings and was killed."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 4,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "All 3 precast wall/roof panel crane & rigging incidents"
+      }
+    },
+    {
+      "query_id": "Q18",
+      "trade": "General Labor / Summer",
+      "planned_activity": "Manual site cleanup and unloading timber bundles in 102 F afternoon heat",
+      "retrieved_top_3": [
+        {
+          "record_id": "220877732",
+          "narrative": "At 6:00 p.m. on August 15, 2016, an employee, after unloading steel all morning, ate lunch and returned to work at 1:00 p.m. At 200 p.m. the employee was cramping and instructed to rest in the shade and hydrate. At 5 p.m. the employee collapsed. The employee died from suspected heat related illness.",
+          "cause": "Other",
+          "activity": "Other",
+          "equipment_involved": "none / not specified",
+          "missing_control": "None stated",
+          "evidence_span": "on August 15, 2016, an employee, after unloading steel all morning, ate lunch and returned to work at 1:00 p.m.",
+          "bm25_score": 14.3634,
+          "dense_score": 0.0,
+          "rrf_score": 0.02357,
+          "rerank_score": -8.4433,
+          "confidence_pct": 0.0
+        },
+        {
+          "record_id": "220845499",
+          "narrative": "At 4:50 p.m. on April 13, 2016, an employee was assigned the task of repairing a commercial lawn mower on a cloudy and humid day, outside, temp was about 67 degrees F. The facility was a sawmill complex of 50+ acres. At the time of the incident, he was working alone, soon to be joined by a co-worker, part of a 2-person maintenance team working day shift, 7 am -- 7 pm. The employee left his assigned jobsite before starting, and began walking into a tall pellet mill, partially obstructed by a 10-12 ft. high pile of woodchips, his destination unknown. He entered the pathway of a Caterpillar 950K front-end loader and he was run over by the large industrial vehicle. He was not wearing hi-visibility clothing, and the wheel loader top lights were not on as it traveled forward carrying a load of wood shavings in its bucket, bottom positioned about 4 ft. from ground. The employee sustained internal crushing injuries causing near-immediate death.",
+          "cause": "Struck by object",
+          "activity": "Other",
+          "equipment_involved": "none / not specified",
+          "missing_control": "None stated",
+          "evidence_span": "He entered the pathway of a Caterpillar 950K front-end loader and he was run over by the large industrial vehicle.",
+          "bm25_score": 7.5391,
+          "dense_score": 0.3562,
+          "rrf_score": 0.02262,
+          "rerank_score": -8.878,
+          "confidence_pct": 0.0
+        },
+        {
+          "record_id": "220874853",
+          "narrative": "At 11:43 a.m. on August 2, 2016, an employee was working in a warehouse unloading an intermodal container. The employee fell backwards in the dock area near the opening of the intermodal container. He was killed by possible heat stress.",
+          "cause": "Fall from height",
+          "activity": "Other",
+          "equipment_involved": "none / not specified",
+          "missing_control": "None stated",
+          "evidence_span": "The employee fell backwards in the dock area near the opening of the intermodal container.",
+          "bm25_score": 13.0774,
+          "dense_score": 0.0,
+          "rrf_score": 0.02308,
+          "rerank_score": -8.9639,
+          "confidence_pct": 0.0
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Manual site cleanup and unloading timber bundles in 102 F afternoon heat",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220877732, 220845499, 220874853), primary historical hazards for this task involve Other, Struck by object, Fall from height. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Other risk during other involving none / not specified (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220877732"
+            ],
+            "verbatim_quote": "on August 15, 2016, an employee, after unloading steel all morning, ate lunch and returned to work at 1:00 p.m."
+          },
+          {
+            "hazard_summary": "Struck by object risk during other involving none / not specified (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220845499"
+            ],
+            "verbatim_quote": "He entered the pathway of a Caterpillar 950K front-end loader and he was run over by the large industrial vehicle."
+          },
+          {
+            "hazard_summary": "Fall from height risk during other involving none / not specified (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220874853"
+            ],
+            "verbatim_quote": "The employee fell backwards in the dock area near the opening of the intermodal container."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 4,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "#1 & #3 heat stress unloading steel/containers; #2 lawn mower"
+      }
+    },
+    {
+      "query_id": "Q19",
+      "trade": "Mechanical / Grinding",
+      "planned_activity": "Grinding galvanized steel hangers with an angle grinder near welding operations",
+      "retrieved_top_3": [
+        {
+          "record_id": "220936108",
+          "narrative": "At 1:35 p.m. on Januray 31, 2017, Employee #1 was welding together intermediates which cames to him in eleven pieces, one upper shell , one lower shell , one divider and eight flange pieces. After Employee #1 was done welding the parts together, Employee #1 used a Makita Angle Grinder with a 7 x 5/8 inch wheel, serial # 239130A with an 8600 max RPM, to clean/grind the flange and inlet. Based on interviews with co-workers, Employee #1 was using an angle grinder without a guard in the welding department. The angle grinder kicked back, cutting Employee #1's leg. According to employee statements, Employee #1 was sitting down on a short stool with the angle grinder between his legs holding it upside down, which is the incorrect position. However, no one actually saw him get injured.",
+          "cause": "Other",
+          "activity": "Other",
+          "equipment_involved": "angle grinder",
+          "missing_control": "None stated",
+          "evidence_span": "Based on interviews with co-workers, Employee #1 was using an angle grinder without a guard in the welding department.",
+          "bm25_score": 26.7951,
+          "dense_score": 0.5393,
+          "rrf_score": 0.03227,
+          "rerank_score": 2.575,
+          "confidence_pct": 92.9
+        },
+        {
+          "record_id": "220941090",
+          "narrative": "At 9:45 a.m. on March 9, 2017, Employee #1, employed by a quarry operator, was operating a grinder machine. He was grinding the edge of a .5-inch piece of steel when the grinding wheel caught on the jagged edge of the steel. The grinder kicked back and came into contact with Employee #1's arm. Emergency services were called, and Employee #1 was transported to the hospital. He was admitted and treated for a laceration to his forearm.",
+          "cause": "Other",
+          "activity": "Welding/cutting",
+          "equipment_involved": "angle grinder",
+          "missing_control": "None stated",
+          "evidence_span": "He was grinding the edge of a .5-inch piece of steel when the grinding wheel caught on the jagged edge of the steel.",
+          "bm25_score": 30.7611,
+          "dense_score": 0.4556,
+          "rrf_score": 0.032,
+          "rerank_score": -1.6319,
+          "confidence_pct": 16.4
+        },
+        {
+          "record_id": "220930630",
+          "narrative": "At 12:00 p.m. on December 19, 2016, while Employee #1 conducted welding and grinding activities on a piece of structural steel, a piece of metal shaving lodged into his eye, resulting in an eye infection.",
+          "cause": "Other",
+          "activity": "Welding/cutting",
+          "equipment_involved": "none / not specified",
+          "missing_control": "None stated",
+          "evidence_span": "on December 19, 2016, while Employee #1 conducted welding and grinding activities on a piece of structural steel, a piece of metal shaving lodged into his eye, resulting in an eye infection.",
+          "bm25_score": 19.5826,
+          "dense_score": 0.33,
+          "rrf_score": 0.02758,
+          "rerank_score": -2.7789,
+          "confidence_pct": 5.8
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Grinding galvanized steel hangers with an angle grinder near welding operations",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220936108, 220941090, 220930630), primary historical hazards for this task involve Other. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Other risk during other involving angle grinder (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220936108"
+            ],
+            "verbatim_quote": "Based on interviews with co-workers, Employee #1 was using an angle grinder without a guard in the welding department."
+          },
+          {
+            "hazard_summary": "Other risk during welding/cutting involving angle grinder (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220941090"
+            ],
+            "verbatim_quote": "He was grinding the edge of a .5-inch piece of steel when the grinding wheel caught on the jagged edge of the steel."
+          },
+          {
+            "hazard_summary": "Other risk during welding/cutting involving none / not specified (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220930630"
+            ],
+            "verbatim_quote": "on December 19, 2016, while Employee #1 conducted welding and grinding activities on a piece of structural steel, a piece of metal shaving lodged into his eye, resulting in an eye infection."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 5,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "All 3 angle grinder / welding steel incidents"
+      }
+    },
+    {
+      "query_id": "Q20",
+      "trade": "Foundation / Trenching",
+      "planned_activity": "Checking grade inside an 8 ft foundation cut while backhoe idles at the top edge",
+      "retrieved_top_3": [
+        {
+          "record_id": "220788392",
+          "narrative": "At 9:00 a.m. on August 12, 2015, the employee was the ground man, checking the grade of the cut performed by the milling machine. The employee was riding on the road milling machine to go back to the beginning of the pass to do one last pass. The employee fell from the platform onto the roadway and was ran over by the milling machine. Employee was killed.",
+          "cause": "Fall from height",
+          "activity": "Other",
+          "equipment_involved": "none / not specified",
+          "missing_control": "None stated",
+          "evidence_span": "The employee fell from the platform onto the roadway and was ran over by the milling machine.",
+          "bm25_score": 18.8657,
+          "dense_score": 0.3448,
+          "rrf_score": 0.02762,
+          "rerank_score": -4.7358,
+          "confidence_pct": 0.9
+        },
+        {
+          "record_id": "220779441",
+          "narrative": "At 9:00 a.m. on July 8, 2015, an employee was guiding a gasoline tamper from a Case brand 580 Super L loader backhoe bucket as it was lowered into an excavation. The backhoe fell into the excavation as the backhoe bucket was lowered and fell on top of the employee; crushing the employee. crushing the employee.",
+          "cause": "Fall from height",
+          "activity": "Excavation",
+          "equipment_involved": "backhoe",
+          "missing_control": "None stated",
+          "evidence_span": "The backhoe fell into the excavation as the backhoe bucket was lowered and fell on top of the employee; crushing the employee.",
+          "bm25_score": 24.0334,
+          "dense_score": 0.0,
+          "rrf_score": 0.02409,
+          "rerank_score": -6.4347,
+          "confidence_pct": 0.2
+        },
+        {
+          "record_id": "220907125",
+          "narrative": "At 2:45 p.m. on November 19, 2016, an employee was cutting an 8 inch waterline inside an 8 foot trench. As the employee cut the pipe, the rescuesaw kicked back and cut his neck.",
+          "cause": "Trench/cave-in",
+          "activity": "Excavation",
+          "equipment_involved": "trench wall",
+          "missing_control": "None stated",
+          "evidence_span": "on November 19, 2016, an employee was cutting an 8 inch waterline inside an 8 foot trench.",
+          "bm25_score": 20.1956,
+          "dense_score": 0.0,
+          "rrf_score": 0.02357,
+          "rerank_score": -6.6949,
+          "confidence_pct": 0.1
+        }
+      ],
+      "generated_briefing": {
+        "planned_activity": "Checking grade inside an 8 ft foundation cut while backhoe idles at the top edge",
+        "overall_risk_note": "Based strictly on retrieved OSHA precedents (220788392, 220779441, 220907125), primary historical hazards for this task involve Fall from height, Trench/cave-in. Enforce cited controls before starting work.",
+        "warnings": [
+          {
+            "hazard_summary": "Fall from height risk during other involving none / not specified (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220788392"
+            ],
+            "verbatim_quote": "The employee fell from the platform onto the roadway and was ran over by the milling machine."
+          },
+          {
+            "hazard_summary": "Fall from height risk during excavation involving backhoe (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220779441"
+            ],
+            "verbatim_quote": "The backhoe fell into the excavation as the backhoe bucket was lowered and fell on top of the employee; crushing the employee."
+          },
+          {
+            "hazard_summary": "Trench/cave-in risk during excavation involving trench wall (missing control: None stated).",
+            "preventive_control": "Perform a pre-task Job Safety Analysis (JSA) with the crew covering the specific hazard mechanism described in the cited record.",
+            "cited_record_ids": [
+              "220907125"
+            ],
+            "verbatim_quote": "on November 19, 2016, an employee was cutting an 8 inch waterline inside an 8 foot trench."
+          }
+        ]
+      },
+      "generation_backend": "extractive_grounded_fallback (ollama_offline)",
+      "programmatic_grounding_check": {
+        "passed": true,
+        "n_warnings": 3,
+        "n_verified": 3,
+        "failures": []
+      },
+      "human_evaluation_template": {
+        "relevance_score_1_to_5": 3,
+        "grounding_faithfulness_pass_fail": "Pass",
+        "reviewer_notes": "#2 backhoe fell in excavation & #3 8-ft trench; #1 milling grade"
+      }
+    }
+  ]
+}

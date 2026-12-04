@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+AI ML Case Study Assignment.pdf
+outputs/Case5_Complete_Project_Guide.docx

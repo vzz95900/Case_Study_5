@@ -1,0 +1,102 @@
+[
+  {
+    "query_id": "Q01",
+    "trade": "Formwork / Carpentry",
+    "planned_activity": "Shuttering for a bridge pier at 8 m height with a crane working nearby"
+  },
+  {
+    "query_id": "Q02",
+    "trade": "Excavation / Utilities",
+    "planned_activity": "Laying 200mm PVC sewer pipe inside a 9 ft deep trench after overnight rain"
+  },
+  {
+    "query_id": "Q03",
+    "trade": "Roofing",
+    "planned_activity": "Tearing off old warehouse roof membrane near unguarded acrylic skylights"
+  },
+  {
+    "query_id": "Q04",
+    "trade": "Electrical",
+    "planned_activity": "Terminating feeder cables inside a 480V commercial distribution panel"
+  },
+  {
+    "query_id": "Q05",
+    "trade": "Masonry / Scaffolding",
+    "planned_activity": "Laying exterior concrete blocks from a three-tier tubular welded scaffold"
+  },
+  {
+    "query_id": "Q06",
+    "trade": "Steel Erection / Rigging",
+    "planned_activity": "Hoisting steel roof trusses with a boom truck crane near overhead 13.8 kV power lines"
+  },
+  {
+    "query_id": "Q07",
+    "trade": "Concreting",
+    "planned_activity": "Pumping ready-mix concrete for a 4th floor commercial slab pour"
+  },
+  {
+    "query_id": "Q08",
+    "trade": "Welding / Pipefitting",
+    "planned_activity": "Oxy-acetylene torch cutting of structural steel brackets on a mezzanine"
+  },
+  {
+    "query_id": "Q09",
+    "trade": "Glazing / Aerial Lift",
+    "planned_activity": "Installing curtain wall glass panels from a scissor lift beneath ceiling steel joists"
+  },
+  {
+    "query_id": "Q10",
+    "trade": "Highway / Paving",
+    "planned_activity": "Checking asphalt grade behind backing dump trucks in an active highway lane"
+  },
+  {
+    "query_id": "Q11",
+    "trade": "Rebar / Ironwork",
+    "planned_activity": "Bending and placing pre-tied rebar cages on a multi-family foundation mat"
+  },
+  {
+    "query_id": "Q12",
+    "trade": "Residential Roofing",
+    "planned_activity": "Carrying shingle bundles up a 24 ft aluminum extension ladder onto a pitched residential roof"
+  },
+  {
+    "query_id": "Q13",
+    "trade": "Interior Finish / Plastering",
+    "planned_activity": "Skim-coating lobby ceiling from a rolling baker scaffold over concrete floor"
+  },
+  {
+    "query_id": "Q14",
+    "trade": "Concrete Finishing",
+    "planned_activity": "Kneeling to hand-trowel wet ready-mix concrete slab for an industrial warehouse"
+  },
+  {
+    "query_id": "Q15",
+    "trade": "Formwork Stripping",
+    "planned_activity": "Stripping vertical wall formwork panels and carrying ply sheets across cluttered slab"
+  },
+  {
+    "query_id": "Q16",
+    "trade": "Earthmoving",
+    "planned_activity": "Using an excavator to lift steel trench plates next to roadside utility poles"
+  },
+  {
+    "query_id": "Q17",
+    "trade": "Crane Operations",
+    "planned_activity": "Setting precast wall panels with a mobile crane on soft compacted backfill"
+  },
+  {
+    "query_id": "Q18",
+    "trade": "General Labor / Summer",
+    "planned_activity": "Manual site cleanup and unloading timber bundles in 102 F afternoon heat"
+  },
+  {
+    "query_id": "Q19",
+    "trade": "Mechanical / Grinding",
+    "planned_activity": "Grinding galvanized steel hangers with an angle grinder near welding operations"
+  },
+  {
+    "query_id": "Q20",
+    "trade": "Foundation / Trenching",
+    "planned_activity": "Checking grade inside an 8 ft foundation cut while backhoe idles at the top edge"
+  }
+]
